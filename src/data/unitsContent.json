@@ -1,0 +1,37 @@
+{
+  "Matemáticas": {
+    "unidad1": {
+      "title": "Álgebra Básica",
+      "description": "Operaciones, ecuaciones y expresiones algebraicas.",
+      "content": [
+        "Concepto de variable.",
+        "Ecuaciones lineales.",
+        "Propiedades de las operaciones.",
+        "Problemas de aplicación."
+      ]
+    },
+    "unidad2": {
+      "title": "Geometría",
+      "description": "Ángulos, figuras y teoremas básicos.",
+      "content": [
+        "Ángulos y rectas notables.",
+        "Figuras geométricas.",
+        "Teorema de Pitágoras.",
+        "Área y perímetro."
+      ]
+    }
+  },
+
+  "Historia": {
+    "unidad1": {
+      "title": "Antiguas Civilizaciones",
+      "description": "Egipto, Mesopotamia, China y más.",
+      "content": [
+        "Mesopotamia.",
+        "Egipto.",
+        "China antigua.",
+        "Aportes culturales."
+      ]
+    }
+  }
+}

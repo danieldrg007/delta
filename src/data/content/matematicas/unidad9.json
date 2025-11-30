@@ -1,0 +1,113 @@
+[
+    {
+      "id": "alg-u2-l1",
+      "title": "Suma y Resta de Polinomios",
+      "content": "<h3>Suma de Polinomios</h3><p>Para sumar polinomios, simplemente se combinan los <strong>términos semejantes</strong> (mismas letras con mismos exponentes).<br><em>Ejemplo:</em> $(3x + 2y) + (5x - y) = (3x+5x) + (2y-y) = 8x + y$.</p><h3>Resta de Polinomios</h3><p>Aquí hay una trampa clásica del examen: <strong>El signo menos afecta a todo lo que está en el paréntesis de la derecha</strong>.</p><p>$$ (5a + 3b) - (2a - b) $$</p><p>El menos cambia los signos del segundo polinomio: $5a + 3b - 2a + b = 3a + 4b$.</p>",
+      "quiz": [
+        {
+          "question": "El resultado de sumar (3x² - 5x + 1) + (x² + 2x - 3) es:",
+          "options": ["4x² - 3x - 2", "3x² - 7x + 4", "4x² + 3x + 2", "2x² - 3x - 2"],
+          "correct": 0,
+          "explanation": "Sumamos términos semejantes: 3x²+x²=4x²; -5x+2x=-3x; 1-3=-2. Resultado: 4x² - 3x - 2."
+        },
+        {
+          "question": "Al restar (4a - 2b) - (a + 5b), el primer paso correcto es:",
+          "options": ["4a - 2b - a - 5b", "4a - 2b + a + 5b", "4a - 2b - a + 5b", "3a + 3b"],
+          "correct": 0,
+          "explanation": "El signo negativo fuera del paréntesis cambia el signo de TODOS los términos de adentro: - (a + 5b) se vuelve -a - 5b."
+        },
+        {
+          "question": "Simplifica: 2x - [3y - (2x - y)]",
+          "options": ["4x - 4y", "0", "4x - 2y", "x - y"],
+          "correct": 0,
+          "explanation": "Primero el paréntesis interno: - (2x - y) = -2x + y. Queda 2x - [3y - 2x + y] = 2x - [4y - 2x]. Cambiamos signos: 2x - 4y + 2x = 4x - 4y."
+        },
+        {
+          "question": "Si P = 2x + 1 y Q = 3x - 5, ¿cuánto es P - Q?",
+          "options": ["-x + 6", "-x - 4", "5x - 4", "x + 6"],
+          "correct": 0,
+          "explanation": "(2x + 1) - (3x - 5) = 2x + 1 - 3x + 5 = -x + 6."
+        },
+        {
+          "question": "¿Qué pasa con los exponentes al sumar términos semejantes?",
+          "options": ["Se suman", "Se multiplican", "Se restan", "Se quedan igual"],
+          "correct": 3,
+          "explanation": "En la suma y resta algebraica, solo se operan los coeficientes. La parte literal y sus exponentes permanecen intactos (x² + x² = 2x²)."
+        }
+      ]
+    },
+    {
+      "id": "alg-u2-l2",
+      "title": "Multiplicación Algebraica",
+      "content": "<h3>Leyes de los Exponentes para Multiplicar</h3><p>Regla de oro: <strong>Los coeficientes se multiplican y los exponentes de bases iguales se suman</strong>.</p>$$ (ax^m) \\cdot (bx^n) = (a \\cdot b) x^{m+n} $$<h3>Monomio por Polinomio</h3><p>Se aplica la propiedad distributiva: El término de afuera multiplica a <strong>cada uno</strong> de los términos de adentro.</p><p><em>Ejemplo:</em> $2x(3x + 4) = (2x\\cdot3x) + (2x\\cdot4) = 6x^2 + 8x$.</p>",
+      "quiz": [
+        {
+          "question": "El resultado de (3x²)(4x³) es:",
+          "options": ["12x^5", "7x^5", "12x^6", "7x^6"],
+          "correct": 0,
+          "explanation": "Multiplicamos coeficientes: 3*4=12. Sumamos exponentes: 2+3=5. Resultado: 12x^5."
+        },
+        {
+          "question": "Al desarrollar -2a(a - 3b) obtenemos:",
+          "options": ["-2a² + 6ab", "-2a² - 6ab", "-2a + 6b", "2a² + 6ab"],
+          "correct": 0,
+          "explanation": "(-2a)(a) = -2a². (-2a)(-3b) = +6ab (menos por menos da más)."
+        },
+        {
+          "question": "¿Cuál es el área de un rectángulo de base (x+2) y altura 3x?",
+          "options": ["3x² + 6x", "4x + 2", "3x² + 2", "3x + 6"],
+          "correct": 0,
+          "explanation": "Área = base * altura = 3x(x + 2) = 3x² + 6x."
+        },
+        {
+          "question": "El producto de (x + 1)(x + 2) es:",
+          "options": ["x² + 3x + 2", "x² + 2", "x² + x + 2", "2x + 3"],
+          "correct": 0,
+          "explanation": "Multiplicamos todo por todo: x*x=x², x*2=2x, 1*x=x, 1*2=2. Sumamos semejantes: x² + 3x + 2."
+        },
+        {
+          "question": "Simplifica: (x^2)^3",
+          "options": ["x^6", "x^5", "x^8", "3x^2"],
+          "correct": 0,
+          "explanation": "Es potencia de potencia, los exponentes se multiplican: 2 * 3 = 6."
+        }
+      ]
+    },
+    {
+      "id": "alg-u2-l3",
+      "title": "División Algebraica",
+      "content": "<h3>Leyes de los Exponentes para Dividir</h3><p>Regla de oro: <strong>Los coeficientes se dividen y los exponentes de bases iguales se restan</strong>.</p>$$ \\frac{ax^m}{bx^n} = (\\frac{a}{b}) x^{m-n} $$<h3>Polinomio entre Monomio</h3><p>Se separa cada término del numerador y se divide individualmente entre el monomio del denominador.</p><p><em>Ejemplo:</em> $\\frac{4x^3 + 2x}{2x} = \\frac{4x^3}{2x} + \\frac{2x}{2x} = 2x^2 + 1$.</p>",
+      "quiz": [
+        {
+          "question": "El resultado de dividir 10x^5 entre 2x^2 es:",
+          "options": ["5x^3", "5x^2.5", "8x^3", "12x^7"],
+          "correct": 0,
+          "explanation": "Dividimos coeficientes: 10/2 = 5. Restamos exponentes: 5 - 2 = 3. Resultado: 5x^3."
+        },
+        {
+          "question": "Simplifica: (12a³b - 6a²b) / 3ab",
+          "options": ["4a² - 2a", "4a²b - 2a", "4a - 2", "4a² - 2ab"],
+          "correct": 0,
+          "explanation": "Separamos: (12a³b/3ab) - (6a²b/3ab). 12/3=4, a³/a=a², b/b=1. Luego 6/3=2, a²/a=a, b/b=1. Queda 4a² - 2a."
+        },
+        {
+          "question": "¿Qué sucede si al restar exponentes el resultado es cero (ej. x^0)?",
+          "options": ["Se vuelve 1", "Se vuelve 0", "Se vuelve x", "Es un error"],
+          "correct": 0,
+          "explanation": "Todo número (distinto de cero) elevado a la potencia 0 es igual a 1."
+        },
+        {
+          "question": "Divide: -15x^4y / -5x^2y",
+          "options": ["3x^2", "-3x^2", "3x^2y", "10x^2"],
+          "correct": 0,
+          "explanation": "Menos entre menos da más. 15/5 = 3. x^4/x^2 = x^2. y/y se cancela (es 1)."
+        },
+        {
+          "question": "El resultado de (x^2 + x) / x es:",
+          "options": ["x + 1", "x", "x^2", "1"],
+          "correct": 0,
+          "explanation": "x²/x = x. x/x = 1. Resultado: x + 1."
+        }
+      ]
+    }
+  ]

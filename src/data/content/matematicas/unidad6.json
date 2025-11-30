@@ -1,0 +1,113 @@
+[
+    {
+      "id": "mat-u6-l1",
+      "title": "Potenciación y Leyes de los Exponentes",
+      "content": "<h3>Concepto de Potencia</h3><p>La potenciación es multiplicar la base por sí misma tantas veces como indique el exponente ($a^n$).</p><h3>Leyes Fundamentales (Memorízalas)</h3><ul><li><strong>Producto de bases iguales:</strong> Se suman los exponentes ($a^m \\cdot a^n = a^{m+n}$).</li><li><strong>Cociente de bases iguales:</strong> Se restan los exponentes ($\\frac{a^m}{a^n} = a^{m-n}$).</li><li><strong>Potencia de potencia:</strong> Se multiplican los exponentes ($(a^m)^n = a^{m \\cdot n}$).</li><li><strong>Exponente Cero:</strong> Todo número elevado a la 0 es 1 ($a^0 = 1$, con $a \\neq 0$).</li><li><strong>Exponente Negativo:</strong> Se invierte la base ($a^{-n} = \\frac{1}{a^n}$).</li></ul>",
+      "quiz": [
+        {
+          "question": "Al simplificar la expresión (x^2)(x^3), el resultado es:",
+          "options": ["x^6", "x^5", "2x^5", "x"],
+          "correct": 1,
+          "explanation": "En la multiplicación de bases iguales, los exponentes se suman: 2 + 3 = 5."
+        },
+        {
+          "question": "¿Cuál es el resultado de 5^0?",
+          "options": ["0", "5", "1", "Indefinido"],
+          "correct": 2,
+          "explanation": "Por ley de los exponentes, cualquier número (distinto de cero) elevado a la potencia cero es igual a 1."
+        },
+        {
+          "question": "El resultado de (2^3)^2 es:",
+          "options": ["2^5", "2^6", "2^1", "4^3"],
+          "correct": 1,
+          "explanation": "Es una potencia de potencia, por lo que los exponentes se multiplican: 3 * 2 = 6."
+        },
+        {
+          "question": "¿Cómo se expresa x^-2 con exponente positivo?",
+          "options": ["-x^2", "1/x^2", "x^2/1", "2x"],
+          "correct": 1,
+          "explanation": "Un exponente negativo indica el recíproco de la base: x^-2 = 1/x^2."
+        },
+        {
+          "question": "Al dividir a^7 / a^3 obtenemos:",
+          "options": ["a^4", "a^10", "a^21", "a^2.33"],
+          "correct": 0,
+          "explanation": "En la división de bases iguales, al exponente de arriba se le resta el de abajo: 7 - 3 = 4."
+        }
+      ]
+    },
+    {
+      "id": "mat-u6-l2",
+      "title": "Radicación y Exponentes Fraccionarios",
+      "content": "<h3>¿Qué es la Radicación?</h3><p>Es la operación inversa a la potenciación. Consiste en hallar un número que multiplicado por sí mismo nos dé el radicando.</p><h3>Ley del Exponente Fraccionario</h3><p>Esta es la regla más importante para el examen: <strong>Una raíz se puede escribir como una potencia fraccionaria</strong>.</p><p>$$ \\sqrt[n]{a^m} = a^{\\frac{m}{n}} $$</p><p><em>El exponente (m) va arriba y el índice de la raíz (n) va abajo.</em><br>Ejemplo: $\\sqrt{x} = x^{\\frac{1}{2}}$.</p><h3>Simplificación de Radicales</h3><p>Para simplificar $\\sqrt{8}$, busca factores con raíz exacta: $\\sqrt{4 \\cdot 2} = 2\\sqrt{2}$.</p>",
+      "quiz": [
+        {
+          "question": "Expresa la raíz cúbica de x al cuadrado como exponente fraccionario:",
+          "options": ["x^(3/2)", "x^(2/3)", "x^6", "x^(1/3)"],
+          "correct": 1,
+          "explanation": "El índice de la raíz (3) pasa a ser el denominador y el exponente (2) el numerador: x^(2/3)."
+        },
+        {
+          "question": "El resultado de 8^(1/3) es:",
+          "options": ["2", "2.66", "4", "8/3"],
+          "correct": 0,
+          "explanation": "Elevar a la 1/3 es lo mismo que sacar raíz cúbica. La raíz cúbica de 8 es 2 (porque 2*2*2=8)."
+        },
+        {
+          "question": "Al simplificar √12 obtenemos:",
+          "options": ["6", "3√2", "2√3", "4√3"],
+          "correct": 2,
+          "explanation": "Descomponemos 12 en 4*3. La raíz de 4 es 2 y el 3 se queda dentro. Resultado: 2√3."
+        },
+        {
+          "question": "¿Cuál es el valor de √25 + √9?",
+          "options": ["√34", "8", "15", "5.9"],
+          "correct": 1,
+          "explanation": "Calculamos cada raíz por separado: 5 + 3 = 8. (Nota: No se pueden sumar los radicandos directamente)."
+        },
+        {
+          "question": "Si x^(1/2) = 4, ¿cuánto vale x?",
+          "options": ["2", "8", "16", "4"],
+          "correct": 2,
+          "explanation": "x^(1/2) es la raíz cuadrada de x. Si la raíz cuadrada es 4, entonces x debe ser 16 (4*4)."
+        }
+      ]
+    },
+    {
+      "id": "mat-u6-l3",
+      "title": "Racionalización",
+      "content": "<h3>¿Qué es Racionalizar?</h3><p>En matemáticas, se considera 'inelegante' dejar una raíz en el denominador (parte de abajo) de una fracción. Racionalizar es el proceso de eliminar esa raíz.</p><h3>Caso 1: Monomios (Una sola raíz abajo)</h3><p>Multiplica arriba y abajo por la misma raíz que quieres eliminar.<br>Ejemplo: $\\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{2}}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$.</p><h3>Caso 2: Binomios (Suma/Resta con raíz)</h3><p>Multiplica por el <strong>conjugado</strong> (cambia el signo de en medio).<br>Si tienes $1 + \\sqrt{2}$, multiplicas por $1 - \\sqrt{2}$. Esto crea una diferencia de cuadrados que elimina la raíz.</p>",
+      "quiz": [
+        {
+          "question": "Racionaliza la expresión 1/√3:",
+          "options": ["3/√3", "√3/3", "1/3", "3"],
+          "correct": 1,
+          "explanation": "Multiplicamos numerador y denominador por √3. Arriba queda 1*√3=√3. Abajo √3*√3=3."
+        },
+        {
+          "question": "¿Cuál es el conjugado de (3 - √5)?",
+          "options": ["-3 - √5", "3 + √5", "3 - 5", "√5 - 3"],
+          "correct": 1,
+          "explanation": "El conjugado consiste en cambiar el signo central del binomio. De menos (-) cambia a más (+)."
+        },
+        {
+          "question": "¿Para qué sirve la racionalización?",
+          "options": ["Para encontrar el valor de x", "Para eliminar raíces del denominador", "Para invertir la fracción", "Para sumar exponentes"],
+          "correct": 1,
+          "explanation": "Es un procedimiento algebraico para reescribir una fracción de modo que no haya radicales en el denominador."
+        },
+        {
+          "question": "Al multiplicar (√x + 1)(√x - 1) obtenemos:",
+          "options": ["x - 1", "x + 1", "x^2 - 1", "2√x"],
+          "correct": 0,
+          "explanation": "Son binomios conjugados. El resultado es el cuadrado del primero menos el cuadrado del segundo: (√x)^2 - 1^2 = x - 1."
+        },
+        {
+          "question": "Racionaliza 2/√2",
+          "options": ["1", "√2", "2", "4"],
+          "correct": 1,
+          "explanation": "Multiplicamos por √2/√2. Queda (2√2)/2. Se cancelan los 2 y solo queda √2."
+        }
+      ]
+    }
+  ]

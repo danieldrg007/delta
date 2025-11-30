@@ -1,0 +1,113 @@
+[
+    {
+      "id": "alg-u9-l1",
+      "title": "Desigualdades Lineales y Propiedades",
+      "content": "<h3>¿Qué es una Desigualdad?</h3><p>Es una expresión que indica que una cantidad es mayor o menor que otra. Se usan los signos:</p><ul><li>$>$ Mayor que</li><li>$<$ Menor que</li><li>$\\geq$ Mayor o igual que</li><li>$\\leq$ Menor o igual que</li></ul><h3>La Regla de Oro (Peligro)</h3><p>Se resuelven igual que las ecuaciones, despejando la $x$, PERO: <strong>Si multiplicas o divides por un número negativo, el sentido de la desigualdad se invierte.</strong></p><p><em>Ejemplo:</em> $-2x > 6$. Al pasar el -2 dividiendo, el $>$ cambia a $<$.<br>Resultado: $x < -3$.</p>",
+      "quiz": [
+        {
+          "question": "Resuelve: -3x < 12",
+          "options": ["x < -4", "x > -4", "x < 4", "x > 4"],
+          "correct": 1,
+          "explanation": "Al dividir entre -3, el signo '<' se voltea a '>'. 12 / -3 = -4. Resultado: x > -4."
+        },
+        {
+          "question": "Si x + 5 > 8, entonces:",
+          "options": ["x > 3", "x < 3", "x > 13", "x = 3"],
+          "correct": 0,
+          "explanation": "El 5 pasa restando (la suma/resta no voltea el signo). x > 8 - 5 -> x > 3."
+        },
+        {
+          "question": "¿Qué intervalo representa x >= 5?",
+          "options": ["(5, ∞)", "[5, ∞)", "(-∞, 5]", "(-∞, 5)"],
+          "correct": 1,
+          "explanation": "El símbolo '>=' incluye al 5, por lo que se usa corchete [ . Va hacia el infinito positivo."
+        },
+        {
+          "question": "Resuelve: 2x - 4 <= 6",
+          "options": ["x <= 1", "x <= 5", "x >= 5", "x <= 2"],
+          "correct": 1,
+          "explanation": "2x <= 10. x <= 5. (Como el 2 es positivo, el signo se mantiene igual)."
+        },
+        {
+          "question": "¿Cuándo se debe invertir el símbolo de la desigualdad?",
+          "options": ["Siempre que se despeja", "Nunca", "Al multiplicar o dividir por un negativo", "Al restar un número positivo"],
+          "correct": 2,
+          "explanation": "Es la única regla especial diferente a las ecuaciones."
+        }
+      ]
+    },
+    {
+      "id": "alg-u9-l2",
+      "title": "Intervalos y Gráfica",
+      "content": "<h3>Lectura de Resultados</h3><p>La solución de una desigualdad es un conjunto de números, no solo uno. Se representa de tres formas:</p><ul><li><strong>Desigualdad:</strong> $x > 3$</li><li><strong>Gráfica:</strong> Una recta numérica. Círculo <em>blanco</em> si es abierto ($<, >$), círculo <em>relleno</em> si es cerrado ($\\leq, \\geq$).</li><li><strong>Intervalo:</strong><ul><li>Paréntesis $( )$ para abierto (no incluye el número).</li><li>Corchete $[ ]$ para cerrado (sí incluye el número).</li><li>El infinito $\\infty$ siempre lleva paréntesis.</li></ul></li></ul>",
+      "quiz": [
+        {
+          "question": "El intervalo (-2, 5] significa que x puede ser:",
+          "options": ["Mayor que -2 y menor que 5", "Mayor que -2 y menor o igual a 5", "Mayor o igual a -2 y menor que 5", "Cualquier número"],
+          "correct": 1,
+          "explanation": "Paréntesis en -2 (no lo incluye, >) y corchete en 5 (sí lo incluye, <=)."
+        },
+        {
+          "question": "Gráficamente, x < 4 se representa con:",
+          "options": ["Círculo relleno en 4 y flecha a la izquierda", "Círculo blanco en 4 y flecha a la derecha", "Círculo blanco en 4 y flecha a la izquierda", "Círculo relleno en 4 y flecha a la derecha"],
+          "correct": 2,
+          "explanation": "Menor que 4 va a la izquierda. Al no tener el 'igual', el círculo es blanco (abierto)."
+        },
+        {
+          "question": "¿Cómo se escribe x es mayor o igual a 0?",
+          "options": ["[0, ∞)", "(0, ∞)", "(-∞, 0]", "[0, ∞]"],
+          "correct": 0,
+          "explanation": "Mayor o igual usa corchete. El infinito siempre usa paréntesis."
+        },
+        {
+          "question": "La desigualdad -1 < x < 3 corresponde al intervalo:",
+          "options": ["[-1, 3]", "(-1, 3)", "(-1, 3]", "[-1, 3)"],
+          "correct": 1,
+          "explanation": "Ambos signos son estrictos (<), por lo que ambos extremos son abiertos (paréntesis)."
+        },
+        {
+          "question": "Si la solución es todos los números reales, el intervalo es:",
+          "options": ["(0, ∞)", "(-∞, 0)", "(-∞, ∞)", "[∞, ∞]"],
+          "correct": 2,
+          "explanation": "Abarca toda la recta numérica, desde menos infinito hasta más infinito."
+        }
+      ]
+    },
+    {
+      "id": "alg-u9-l3",
+      "title": "Desigualdades Cuadráticas",
+      "content": "<h3>Método de los Puntos Críticos</h3><p>Para resolver $x^2 - 5x + 6 > 0$:</p><ol><li><strong>Factoriza</strong> como si fuera ecuación: $(x-3)(x-2) = 0$.</li><li>Encuentra los <strong>puntos críticos</strong> (donde se hace cero): $x=3, x=2$.</li><li>Colócalos en la recta numérica. Esto divide la recta en 3 zonas.</li><li><strong>Prueba un valor</strong> de cada zona para ver si el resultado es positivo ($>0$) o negativo ($<0$).</li></ol><p><em>Tip:</em> Si es $>0$, buscas las zonas positivas. Si es $<0$, las negativas.</p>",
+      "quiz": [
+        {
+          "question": "Para resolver x² - 9 < 0, los puntos críticos son:",
+          "options": ["0 y 9", "3 y -3", "9 y -9", "0 y 3"],
+          "correct": 1,
+          "explanation": "Igualamos a cero: x² - 9 = 0 -> x² = 9 -> x = ±3."
+        },
+        {
+          "question": "Si al probar un valor en (x-3)(x+1) > 0 obtienes un número positivo, esa zona:",
+          "options": ["Es parte de la solución", "No es parte de la solución", "Es un punto crítico", "Es indefinida"],
+          "correct": 0,
+          "explanation": "La desigualdad pide que sea MAYOR a cero (positivo). Si la prueba da positivo, esa zona sirve."
+        },
+        {
+          "question": "Solución de x² < 4:",
+          "options": ["x < 2", "x > -2", "-2 < x < 2", "x > 2 o x < -2"],
+          "correct": 2,
+          "explanation": "Los números cuyo cuadrado es menor que 4 son los que están entre -2 y 2 (ej. 0, 1, -1)."
+        },
+        {
+          "question": "Los puntos críticos dividen la recta numérica en:",
+          "options": ["Intervalos de prueba", "Fracciones", "Números enteros", "Ecuaciones"],
+          "correct": 0,
+          "explanation": "Estos puntos cortan la recta en segmentos (intervalos) donde el signo de la desigualdad se mantiene constante."
+        },
+        {
+          "question": "En la desigualdad x(x-1) > 0, ¿el intervalo (0, 1) es solución?",
+          "options": ["Sí", "No", "A veces", "Depende"],
+          "correct": 1,
+          "explanation": "Probamos 0.5: (0.5)(0.5 - 1) = (0.5)(-0.5) = -0.25. Como es negativo y buscamos >0, NO es solución."
+        }
+      ]
+    }
+  ]

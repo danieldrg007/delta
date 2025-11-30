@@ -1,0 +1,12 @@
+﻿[
+  {
+    "id": "hist-mx-u1-l1",
+    "title": "Introducción a Historia de México",
+    "content": "<h3>Bienvenido a Historia de México</h3><p>Esta es la primera lección de la unidad 1. Aquí aprenderás los conceptos básicos.</p>",
+    "quiz": {
+      "question": "¿Entendiste la introducción?",
+      "options": ["Sí, totalmente", "No", "Más o menos", "Tal vez"],
+      "correct": 0
+    }
+  }
+]

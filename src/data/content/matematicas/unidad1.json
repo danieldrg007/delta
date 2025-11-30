@@ -1,0 +1,113 @@
+﻿[
+  {
+    "id": "mat-u1-l1",
+    "title": "Clasificación de los Números Reales",
+    "content": "<h3>Los Números Reales (R)</h3><p>Para el examen, es fundamental que sepas distinguir a qué conjunto pertenece un número. Los números reales se dividen en:</p><ul><li><strong>Números Naturales (N):</strong> Son los que usamos para contar: 1, 2, 3, 4... (Algunos autores incluyen el 0).</li><li><strong>Números Enteros (Z):</strong> Incluyen a los naturales, el cero y los números negativos: ..., -2, -1, 0, 1, 2, ...</li><li><strong>Números Racionales (Q):</strong> Son aquellos que pueden expresarse como el cociente de dos enteros (fracción p/q donde q no es 0). Incluyen decimales finitos (0.25) y periódicos (0.333...).</li><li><strong>Números Irracionales (I):</strong> No se pueden expresar como fracción. Tienen decimales infinitos no periódicos. Ejemplos clásicos: &pi; (pi), e, &radic;2, &radic;3.</li></ul><p><strong>Tip para el examen:</strong> Si ves una raíz que no es exacta (como raíz de 5), es Irracional.</p>",
+    "quiz": [
+      {
+        "question": "¿Cuál de los siguientes números es un número irracional?",
+        "options": ["0.3333...", "Raíz cuadrada de 4", "Pi (π)", "-5"],
+        "correct": 2,
+        "explanation": "Pi tiene decimales infinitos no periódicos y no puede escribirse como fracción de dos enteros."
+      },
+      {
+        "question": "El conjunto de los números enteros (Z) incluye:",
+        "options": ["Solo los positivos", "Positivos, negativos y el cero", "Solo fracciones", "Solo raíces exactas"],
+        "correct": 1,
+        "explanation": "Los enteros (Z) abarcan los naturales, sus inversos aditivos (negativos) y el neutro (cero)."
+      },
+      {
+        "question": "¿Cómo se representa el conjunto de los números Racionales?",
+        "options": ["N", "Z", "Q", "R"],
+        "correct": 2,
+        "explanation": "La letra Q (de 'Quotient' o cociente) representa a los Racionales."
+      },
+      {
+        "question": "El número -8 pertenece a los conjuntos:",
+        "options": ["Naturales y Enteros", "Enteros y Racionales", "Irracionales y Reales", "Solo Naturales"],
+        "correct": 1,
+        "explanation": "-8 es un entero negativo y también es racional porque se puede escribir como -8/1."
+      },
+      {
+        "question": "¿Qué característica tienen los decimales de los números Racionales?",
+        "options": ["Son siempre infinitos no periódicos", "Son finitos o infinitos periódicos", "No existen", "Son siempre ceros"],
+        "correct": 1,
+        "explanation": "Los racionales, al dividirse, terminan (0.5) o se repiten (0.333...), a diferencia de los irracionales."
+      }
+    ]
+  },
+  {
+    "id": "mat-u1-l2",
+    "title": "Propiedades de los Números Reales",
+    "content": "<h3>Axiomas Fundamentales</h3><p>Las operaciones en los números reales siguen reglas estrictas. Memoriza estas propiedades porque suelen venir preguntas teóricas de relacionar columnas:</p><ul><li><strong>Cerradura:</strong> La suma o multiplicación de dos reales da como resultado otro real.</li><li><strong>Conmutativa:</strong> El orden de los factores no altera el producto o la suma. <br><em>Ejemplo:</em> a + b = b + a.</li><li><strong>Asociativa:</strong> Puedes agrupar los términos de forma distinta y el resultado es igual. <br><em>Ejemplo:</em> (a + b) + c = a + (b + c).</li><li><strong>Elemento Neutro:</strong><ul><li>Aditivo: Es el 0 (a + 0 = a).</li><li>Multiplicativo: Es el 1 (a * 1 = a).</li></ul></li><li><strong>Inverso:</strong><ul><li>Aditivo: Es el negativo (-a), tal que a + (-a) = 0.</li><li>Multiplicativo: Es el recíproco (1/a), tal que a * (1/a) = 1.</li></ul></li><li><strong>Distributiva:</strong> a(b + c) = ab + ac.</li></ul>",
+    "quiz": [
+      {
+        "question": "¿Qué propiedad se aplica en la expresión: 3 + 5 = 5 + 3?",
+        "options": ["Asociativa", "Distributiva", "Conmutativa", "Inverso Aditivo"],
+        "correct": 2,
+        "explanation": "La propiedad conmutativa establece que el orden de los sumandos no altera la suma."
+      },
+      {
+        "question": "¿Cuál es el elemento neutro multiplicativo?",
+        "options": ["0", "1", "-1", "Infinito"],
+        "correct": 1,
+        "explanation": "El 1 es el neutro multiplicativo porque cualquier número multiplicado por 1 sigue siendo el mismo."
+      },
+      {
+        "question": "La expresión 2(3 + x) = 6 + 2x es un ejemplo de la propiedad:",
+        "options": ["Asociativa", "Distributiva", "Cerradura", "Identidad"],
+        "correct": 1,
+        "explanation": "La propiedad distributiva multiplica el factor externo por cada uno de los términos dentro del paréntesis."
+      },
+      {
+        "question": "¿Cuál es el inverso aditivo de 5?",
+        "options": ["1/5", "0", "-5", "1"],
+        "correct": 2,
+        "explanation": "El inverso aditivo es el número que sumado al original da 0. En este caso, 5 + (-5) = 0."
+      },
+      {
+        "question": "¿Qué propiedad indica que (a + b) + c = a + (b + c)?",
+        "options": ["Conmutativa", "Distributiva", "Asociativa", "Inverso"],
+        "correct": 2,
+        "explanation": "La propiedad asociativa se refiere a la forma en que agrupamos los términos (usando paréntesis) sin cambiar el resultado."
+      }
+    ]
+  },
+  {
+    "id": "mat-u1-l3",
+    "title": "Orden y Valor Absoluto",
+    "content": "<h3>Recta Numérica y Desigualdades</h3><p>En la recta numérica, un número es <strong>mayor</strong> que otro si está a su <strong>derecha</strong>. <br>Símbolos clave:</p><ul><li><strong>&gt;</strong> Mayor que (ej. 5 &gt; 2)</li><li><strong>&lt;</strong> Menor que (ej. -3 &lt; -1)</li></ul><p><strong>¡Cuidado con los negativos!</strong> -10 es <em>menor</em> que -1, porque -10 está más a la izquierda en la recta.</p><h3>Valor Absoluto</h3><p>El valor absoluto representa la <strong>distancia</strong> de un número al cero, sin importar su signo. Se denota entre barras verticales |x|.</p><ul><li>|5| = 5</li><li>|-5| = 5</li><li>|0| = 0</li></ul><p>Recuerda: El valor absoluto <strong>nunca</strong> es negativo.</p>",
+    "quiz": [
+      {
+        "question": "¿Cuál es el resultado de |-15|?",
+        "options": ["-15", "15", "0", "undefined"],
+        "correct": 1,
+        "explanation": "El valor absoluto mide la distancia al cero, por lo que siempre es positivo. La distancia de -15 a 0 es 15."
+      },
+      {
+        "question": "Elige la relación correcta entre -8 y -3.",
+        "options": ["-8 > -3", "-8 = -3", "-8 < -3", "-8 >= -3"],
+        "correct": 2,
+        "explanation": "-8 es menor que -3 porque en la recta numérica el -8 está más a la izquierda."
+      },
+      {
+        "question": "Si x es un número negativo, entonces |x| es:",
+        "options": ["Negativo", "Positivo", "Cero", "Imaginario"],
+        "correct": 1,
+        "explanation": "El valor absoluto de cualquier número distinto de cero es siempre positivo."
+      },
+      {
+        "question": "¿Cuál es el valor de |5 - 8|?",
+        "options": ["-3", "3", "13", "-13"],
+        "correct": 1,
+        "explanation": "Primero resuelves la operación dentro: 5 - 8 = -3. Luego aplicas el valor absoluto: |-3| = 3."
+      },
+      {
+        "question": "En la recta numérica, ¿dónde se ubican los números reales negativos?",
+        "options": ["A la derecha del 0", "A la izquierda del 0", "Sobre el 0", "No se pueden graficar"],
+        "correct": 1,
+        "explanation": "Por convención, los números negativos se ubican a la izquierda del cero en la recta real."
+      }
+    ]
+  }
+]

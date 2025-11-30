@@ -1,0 +1,113 @@
+[
+    {
+      "id": "alg-u5-l1",
+      "title": "Simplificación de Fracciones Algebraicas",
+      "content": "<h3>El Arte de Cancelar</h3><p>Una fracción algebraica es el cociente de dos polinomios. Para simplificarla, <strong>NO</strong> puedes cancelar términos que se están sumando o restando. Primero debes <strong>factorizar</strong> numerador y denominador.</p><p><strong>Regla de Oro:</strong> Solo se cancelan <strong>factores</strong> (cosas que multiplican), nunca sumandos.</p><p><em>Ejemplo:</em> Simplificar $\\frac{x^2 - 9}{x^2 + 6x + 9}$.</p><ul><li>Factorizamos arriba (Diferencia de Cuadrados): $(x+3)(x-3)$.</li><li>Factorizamos abajo (Trinomio Cuadrado Perfecto): $(x+3)(x+3)$.</li><li>Cancelamos un $(x+3)$ de arriba con uno de abajo.</li><li><strong>Resultado:</strong> $\\frac{x-3}{x+3}$.</li></ul>",
+      "quiz": [
+        {
+          "question": "¿Cuál es el error en esta simplificación: (x + 5) / 5 = x + 1?",
+          "options": ["No hay error", "Se canceló un sumando en lugar de un factor", "El resultado debería ser x", "Faltó factorizar el numerador"],
+          "correct": 1,
+          "explanation": "El 5 en el numerador está sumando, no multiplicando a todo. No se puede cancelar con el denominador."
+        },
+        {
+          "question": "Simplifica la fracción (3x² - 3x) / 3x:",
+          "options": ["x - 1", "x", "x² - 1", "3x"],
+          "correct": 0,
+          "explanation": "Factorizamos el numerador: 3x(x - 1). Cancelamos el 3x de arriba con el de abajo. Queda x - 1."
+        },
+        {
+          "question": "Al simplificar (x² - 4) / (x + 2) obtenemos:",
+          "options": ["x - 2", "x + 2", "x² - 2", "1/x"],
+          "correct": 0,
+          "explanation": "x² - 4 es (x+2)(x-2). Se cancela el (x+2). Resultado: x - 2."
+        },
+        {
+          "question": "¿Qué condición debe cumplir el denominador de una fracción algebraica?",
+          "options": ["Ser positivo", "Ser diferente de cero", "Ser un monomio", "Tener raíz cuadrada"],
+          "correct": 1,
+          "explanation": "La división por cero no está definida. Los valores que hacen cero al denominador se llaman restricciones."
+        },
+        {
+          "question": "Simplifica: 5a / 5a²",
+          "options": ["a", "1/a", "5/a", "1"],
+          "correct": 1,
+          "explanation": "Cancelamos el 5. Arriba tenemos 'a' y abajo 'a²'. Restamos exponentes (1-2 = -1) o dejamos la 'a' abajo. Resultado 1/a."
+        }
+      ]
+    },
+    {
+      "id": "alg-u5-l2",
+      "title": "Suma y Resta de Fracciones Algebraicas",
+      "content": "<h3>Mínimo Común Múltiplo (mcm)</h3><p>Al igual que en aritmética, necesitamos un denominador común. Para hallarlo:</p><ol><li>Factoriza todos los denominadores.</li><li>El mcm se forma con los factores comunes y no comunes con su <strong>mayor exponente</strong>.</li></ol><p><em>Ejemplo:</em> $\\frac{2}{x} + \\frac{3}{x^2}$.<br>El mcm es $x^2$.<br>Convertimos la primera: $\\frac{2x}{x^2} + \\frac{3}{x^2} = \\frac{2x+3}{x^2}$.</p>",
+      "quiz": [
+        {
+          "question": "Para sumar 1/(x+1) + 2/(x-1), el denominador común es:",
+          "options": ["x² - 1", "x + 1", "x - 1", "2x"],
+          "correct": 0,
+          "explanation": "El mcm es el producto de los denominadores distintos: (x+1)(x-1), que equivale a x² - 1."
+        },
+        {
+          "question": "El resultado de la resta 5/a - 2/a es:",
+          "options": ["3", "3/a", "3/a²", "7/a"],
+          "correct": 1,
+          "explanation": "Tienen el mismo denominador. Solo restamos numeradores: (5-2)/a = 3/a."
+        },
+        {
+          "question": "¿Cuál es el mcm de los denominadores 2x y x²?",
+          "options": ["2x²", "2x", "x³", "2x³"],
+          "correct": 0,
+          "explanation": "Coeficientes: mcm de 2 y 1 es 2. Variables: tomamos la de mayor exponente (x²). mcm = 2x²."
+        },
+        {
+          "question": "Suma: x/3 + x/2",
+          "options": ["2x/5", "5x/6", "x²/6", "x/5"],
+          "correct": 1,
+          "explanation": "mcm de 3 y 2 es 6. (2*x + 3*x)/6 = 5x/6."
+        },
+        {
+          "question": "Al restar (x+1)/x - 1/x, el resultado es:",
+          "options": ["1", "x", "1/x", "x/x²"],
+          "correct": 0,
+          "explanation": "Mismo denominador. Restamos numeradores: (x + 1 - 1) / x = x / x = 1."
+        }
+      ]
+    },
+    {
+      "id": "alg-u5-l3",
+      "title": "Multiplicación y División",
+      "content": "<h3>Multiplicación</h3><p>Se multiplica lineal (numerador por numerador). <strong>Tip Pro:</strong> No multipliques los polinomios inmediatamente. Déjalos expresados como factores para ver si puedes cancelar algo de arriba con algo de abajo.</p><h3>División</h3><p>Invierte la segunda fracción (el divisor) y convierte la operación en una multiplicación.</p><p>$$ \\frac{A}{B} \\div \\frac{C}{D} = \\frac{A}{B} \\cdot \\frac{D}{C} = \\frac{AD}{BC} $$</p>",
+      "quiz": [
+        {
+          "question": "El producto de (x/y) * (y/x) es:",
+          "options": ["xy", "1", "0", "x/y"],
+          "correct": 1,
+          "explanation": "Multiplicación lineal: (xy) / (yx). Todo se cancela, el resultado es 1."
+        },
+        {
+          "question": "Divide: (2/x) ÷ (4/x²)",
+          "options": ["x/2", "8/x³", "2x", "1/2x"],
+          "correct": 0,
+          "explanation": "Invertimos la segunda: (2/x) * (x²/4). Multiplicamos: 2x² / 4x. Simplificamos: x/2."
+        },
+        {
+          "question": "Simplifica antes de multiplicar: (x²-1)/5 * 10/(x+1)",
+          "options": ["2(x-1)", "5(x+1)", "2(x+1)", "x-1"],
+          "correct": 0,
+          "explanation": "Factorizamos x²-1 = (x+1)(x-1). La expresión queda [(x+1)(x-1) * 10] / [5 * (x+1)]. Cancelamos (x+1) y simplificamos 10/5=2. Queda 2(x-1)."
+        },
+        {
+          "question": "¿Qué se recomienda hacer antes de efectuar la multiplicación de polinomios en fracciones?",
+          "options": ["Sumar los exponentes", "Factorizar todos los términos", "Desarrollar los binomios", "Invertir las fracciones"],
+          "correct": 1,
+          "explanation": "Factorizar permite identificar términos comunes en el numerador y denominador para cancelarlos y trabajar menos."
+        },
+        {
+          "question": "El recíproco de la fracción (a+b)/2 es:",
+          "options": ["-(a+b)/2", "2/(a+b)", "(a-b)/2", "2(a+b)"],
+          "correct": 1,
+          "explanation": "El recíproco (inverso multiplicativo) consiste en intercambiar numerador y denominador."
+        }
+      ]
+    }
+  ]

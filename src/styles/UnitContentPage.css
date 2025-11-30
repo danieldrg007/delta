@@ -1,0 +1,297 @@
+/* src/styles/UnitContentPage.css */
+
+.content-page-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: 'Inter', sans-serif;
+  color: #334155;
+  background-color: #ffffff; 
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+/* Header y Audio */
+.lesson-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.back-link:hover { color: #2563eb; }
+
+.audio-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.audio-btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.audio-btn.speaking {
+  background: #eff6ff;
+  border-color: #2563eb;
+  animation: pulse 1.5s infinite;
+}
+
+/* Botón IA Explicación */
+.ai-explain-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px rgba(168, 85, 247, 0.25);
+  transition: transform 0.2s;
+}
+.ai-explain-btn:hover:not(:disabled) { transform: translateY(-2px); }
+.ai-explain-btn:disabled { opacity: 0.7; cursor: wait; }
+
+/* Contenido HTML */
+.lesson-title { font-size: 2.2rem; color: #0f172a; margin-bottom: 25px; line-height: 1.2; }
+.lesson-html { font-size: 1.15rem; line-height: 1.8; color: #1e293b; }
+.lesson-html h3 { color: #2563eb; margin-top: 40px; font-size: 1.5rem; }
+.lesson-html ul { background-color: #f8fafc; padding: 20px 20px 20px 40px; border-radius: 12px; margin-bottom: 25px; }
+.divider { margin: 50px 0; border: 0; border-top: 1px solid #e2e8f0; }
+
+/* --- QUIZ --- */
+.quiz-section {
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 40px;
+  transition: all 0.3s ease;
+}
+
+/* Estilo especial cuando es generado por IA */
+.quiz-section.dynamic-mode {
+  background: #f5f3ff; /* Lila muy suave */
+  border: 1px solid #c4b5fd;
+}
+
+.quiz-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.quiz-header-row h3 { margin: 0; color: #0f172a; font-size: 1.2rem; }
+
+/* Botón Generar Quiz */
+.ai-quiz-btn {
+  background: none;
+  border: none;
+  color: #6366f1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+.ai-quiz-btn:hover { background-color: rgba(99, 102, 241, 0.1); }
+
+/* Animación de Carga (Spin) */
+.spin-anim { animation: spin 1s linear infinite; }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.quiz-question { font-weight: 600; font-size: 1.1rem; margin-bottom: 25px; color: #334155; }
+.quiz-options { display: grid; gap: 12px; }
+
+.quiz-opt-btn {
+  padding: 15px 20px;
+  text-align: left;
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #475569;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+.quiz-opt-btn:hover:not(:disabled) { border-color: #94a3b8; background-color: #fcfcfc; }
+.quiz-opt-btn.selected { border-color: #2563eb; background: #eff6ff; color: #2563eb; font-weight: 600; }
+.quiz-opt-btn.correct { border-color: #22c55e; background: #dcfce7; color: #15803d; }
+.quiz-opt-btn.wrong { border-color: #ef4444; background: #fee2e2; color: #b91c1c; opacity: 0.8; }
+
+.check-answer-btn {
+  margin-top: 25px;
+  background: #0f172a;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+}
+.check-answer-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Feedback */
+.feedback-msg { margin-top: 20px; padding: 15px; border-radius: 8px; font-weight: 600; animation: fadeIn 0.3s ease-out; }
+.feedback-msg.success { background: #dcfce7; border: 1px solid #86efac; color: #15803d; }
+.feedback-msg.error { background: #fee2e2; border: 1px solid #fca5a5; color: #b91c1c; display: flex; justify-content: space-between; align-items: center; }
+.retry-btn { font-size: 0.9rem; text-decoration: underline; background: none; border: none; cursor: pointer; color: #b91c1c; font-weight: 600; }
+
+/* Completar */
+.completion-area { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px dashed #e2e8f0; }
+.complete-btn {
+  padding: 16px 32px; font-size: 1.1rem; border-radius: 12px; border: none;
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 700; background: #2563eb; color: white; box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+  transition: all 0.2s; min-width: 280px;
+}
+.complete-btn:hover:not(:disabled) { background: #1d4ed8; transform: translateY(-2px); }
+.complete-btn:disabled { background: #cbd5e1; color: #64748b; cursor: not-allowed; box-shadow: none; transform: none; }
+.complete-btn.completed { background: #22c55e; box-shadow: none; cursor: default; }
+
+.loading-lesson { text-align: center; padding: 60px; color: #64748b; font-size: 1.2rem; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.4); } 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+/* Botón de Siguiente Pregunta */
+.next-q-btn {
+  background: #15803d;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: background 0.2s;
+}
+
+.next-q-btn:hover {
+  background: #166534;
+}
+
+/* Estado de Quiz Finalizado */
+.quiz-finished-state {
+  text-align: center;
+  padding: 20px;
+  background: #f0fdf4; /* Verde muy claro */
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  color: #166534;
+}
+/* src/styles/UnitContentPage.css */
+
+/* src/styles/UnitContentPage.css - AGREGAR AL FINAL */
+
+/* Banner Sutil */
+.completion-banner-compact {
+  background-color: #ecfdf5; 
+  color: #059669; 
+  border: 1px solid #a7f3d0;
+  padding: 12px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 20px auto;
+  width: fit-content;
+  animation: slideUp 0.4s ease-out;
+}
+
+/* Contenedor de Botones Inferiores */
+.nav-actions-row {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  padding-top: 20px;
+  border-top: 1px solid #f1f5f9; /* Línea separadora sutil */
+}
+
+/* Estilo Base de Botones */
+.nav-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px; /* Un poco más grandes para fácil click */
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+/* Botón Secundario (Gris) */
+.nav-action-btn.secondary {
+  background: #f1f5f9;
+  color: #64748b;
+  flex: 1; 
+}
+.nav-action-btn.secondary:hover {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+/* Botón Primario (Azul/Negro) */
+.nav-action-btn.primary {
+  background: #0f172a;
+  color: white;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  flex: 2; 
+}
+.nav-action-btn.primary:hover:not(:disabled) {
+  background: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.25);
+}
+.nav-action-btn.primary:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Mobile adjustment */
+@media (max-width: 500px) {
+  .nav-actions-row {
+    flex-direction: column-reverse; /* Pone el botón de volver abajo */
+  }
+  .nav-action-btn {
+    width: 100%;
+  }
+}

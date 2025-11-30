@@ -1,0 +1,113 @@
+[
+    {
+      "id": "alg-u8-l1",
+      "title": "Ecuaciones Cuadráticas: Conceptos",
+  "content": "<h3>Estructura General</h3><p>Una ecuación de segundo grado tiene la forma $ax^2 + bx + c = 0$, donde $a \\neq 0$. \n\n  [Image of quadratic formula]\n  </p><h3>Clasificación</h3><ul><li><strong>Completas:</strong> Tienen todos los términos ($x^2$, $x$ y número). Ej: $x^2 - 5x + 6 = 0$.</li><li><strong>Incompletas Puras:</strong> Falta el término lineal ($bx$). Forma $ax^2 + c = 0$. Se despeja directo: $x = \\pm \\sqrt{-c/a}$.</li><li><strong>Incompletas Mixtas:</strong> Falta el término independiente ($c$). Forma $ax^2 + bx = 0$. Se resuelven factorizando la $x$.</li></ul>",
+      "quiz": [
+        {
+          "question": "En la ecuación 3x² - 2x + 5 = 0, ¿cuánto valen a, b y c?",
+          "options": ["a=3, b=2, c=5", "a=3, b=-2, c=5", "a=3x, b=-2x, c=5", "a=3, b=2, c=-5"],
+          "correct": 1,
+          "explanation": "El coeficiente 'a' acompaña a x² (3), 'b' acompaña a x (-2, con su signo) y 'c' es el independiente (5)."
+        },
+        {
+          "question": "¿Qué término falta en una ecuación cuadrática incompleta mixta?",
+          "options": ["El término cuadrático (ax²)", "El término lineal (bx)", "El término independiente (c)", "El signo igual"],
+          "correct": 2,
+          "explanation": "Las mixtas tienen la forma ax² + bx = 0, por lo que c = 0 (falta el independiente)."
+        },
+        {
+          "question": "La ecuación x² - 9 = 0 es del tipo:",
+          "options": ["Completa", "Incompleta Mixta", "Incompleta Pura", "Lineal"],
+          "correct": 2,
+          "explanation": "Tiene el término cuadrático y el independiente, pero falta el lineal (bx). Es Pura."
+        },
+        {
+          "question": "¿Cuántas soluciones (raíces) tiene generalmente una ecuación cuadrática?",
+          "options": ["Una", "Dos", "Tres", "Ninguna"],
+          "correct": 1,
+          "explanation": "Por el Teorema Fundamental del Álgebra, el grado de la ecuación (2) indica el número máximo de soluciones (2)."
+        },
+        {
+          "question": "Si a=0 en ax² + bx + c = 0, ¿qué sucede?",
+          "options": ["Sigue siendo cuadrática", "Se vuelve una ecuación lineal", "No tiene solución", "Se vuelve cúbica"],
+          "correct": 1,
+          "explanation": "Si eliminamos el término al cuadrado (a=0), nos queda bx + c = 0, que es una ecuación de primer grado (lineal)."
+        }
+      ]
+    },
+    {
+      "id": "alg-u8-l2",
+      "title": "La Fórmula General",
+      "content": "<h3>La Vieja Confiable</h3><p>Sirve para resolver <strong>cualquier</strong> ecuación cuadrática. ¡Memorízala!</p>$$ x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} $$<h3>El Discriminante ($\\Delta$)</h3><p>Es lo que está dentro de la raíz: $b^2 - 4ac$. Nos dice cuántas soluciones hay:</p><ul><li>$\\Delta > 0$: Dos soluciones reales diferentes.</li><li>$\\Delta = 0$: Una solución real (se repite).</li><li>$\\Delta < 0$: No tiene solución real (son imaginarias).</li></ul>",
+      "quiz": [
+        {
+          "question": "Si el discriminante (b² - 4ac) es negativo, la ecuación tiene:",
+          "options": ["Dos soluciones reales", "Una solución real", "Soluciones imaginarias (complejas)", "Soluciones infinitas"],
+          "correct": 2,
+          "explanation": "No existen raíces cuadradas reales de números negativos, por lo que las soluciones entran al campo de los números complejos."
+        },
+        {
+          "question": "Resuelve x² - 4x + 3 = 0 usando la fórmula.",
+          "options": ["x1=3, x2=1", "x1=-3, x2=-1", "x1=4, x2=3", "x1=2, x2=2"],
+          "correct": 0,
+          "explanation": "-(-4)±√((-4)² - 4(1)(3)) / 2 = (4±√(16-12))/2 = (4±2)/2. Soluciones: 6/2=3 y 2/2=1."
+        },
+        {
+          "question": "En la fórmula general, ¿qué parte se divide entre 2a?",
+          "options": ["Solo la raíz", "Solo -b", "Todo el numerador (-b ± raíz)", "El discriminante"],
+          "correct": 2,
+          "explanation": "La línea de fracción abarca toda la expresión superior: (-b ± raíz) / 2a."
+        },
+        {
+          "question": "Calcula el discriminante de x² + 2x + 1 = 0",
+          "options": ["4", "0", "-4", "2"],
+          "correct": 1,
+          "explanation": "b² - 4ac = (2)² - 4(1)(1) = 4 - 4 = 0. (Esto indica una solución única)."
+        },
+        {
+          "question": "¿Cuál es el primer paso antes de aplicar la fórmula general?",
+          "options": ["Factorizar", "Igualar la ecuación a cero", "Despejar x", "Graficar"],
+          "correct": 1,
+          "explanation": "La ecuación debe estar en la forma ax² + bx + c = 0 para identificar correctamente a, b y c."
+        }
+      ]
+    },
+    {
+      "id": "alg-u8-l3",
+      "title": "Solución por Factorización",
+      "content": "<h3>El Método Rápido</h3><p>Si la ecuación se puede factorizar fácilmente, es mucho más rápido que la fórmula general.</p><p><strong>Paso 1:</strong> Factoriza el trinomio (busca dos números que multiplicados den $c$ y sumados den $b$).<br><strong>Paso 2:</strong> Iguala cada factor a cero.</p><p><em>Ejemplo:</em> $x^2 - 5x + 6 = 0$<br>Factorizamos: $(x - 3)(x - 2) = 0$.<br>Soluciones: $x - 3 = 0 \\rightarrow x_1 = 3$; $x - 2 = 0 \\rightarrow x_2 = 2$.</p>",
+      "quiz": [
+        {
+          "question": "Las soluciones de (x - 5)(x + 2) = 0 son:",
+          "options": ["5 y 2", "-5 y 2", "5 y -2", "-5 y -2"],
+          "correct": 2,
+          "explanation": "Para que el producto sea cero, x-5=0 (x=5) o x+2=0 (x=-2)."
+        },
+        {
+          "question": "Resuelve por factorización: x² - x - 12 = 0",
+          "options": ["4 y -3", "-4 y 3", "4 y 3", "-4 y -3"],
+          "correct": 0,
+          "explanation": "Buscamos números que multiplicados den -12 y sumados -1. Son -4 y 3. Factores: (x-4)(x+3). Soluciones: x=4, x=-3."
+        },
+        {
+          "question": "Solución de la ecuación incompleta x² - 25 = 0",
+          "options": ["5", "-5", "5 y -5", "25"],
+          "correct": 2,
+          "explanation": "Factorizamos como diferencia de cuadrados (x+5)(x-5)=0. O despejamos x²=25 -> x=±5."
+        },
+        {
+          "question": "Para resolver x² + 7x = 0, el método de factorización adecuado es:",
+          "options": ["Diferencia de cuadrados", "Factor común", "Trinomio cuadrado perfecto", "Fórmula general obligatoria"],
+          "correct": 1,
+          "explanation": "Es una incompleta mixta. Sacamos factor común x: x(x + 7) = 0. Soluciones: x=0 y x=-7."
+        },
+        {
+          "question": "Si las raíces son x1=2 y x2=3, ¿cuál es la ecuación original?",
+          "options": ["x² + 5x + 6 = 0", "x² - 5x + 6 = 0", "x² - x - 6 = 0", "x² + x - 6 = 0"],
+          "correct": 1,
+          "explanation": "Reconstruimos los factores: (x-2)(x-3) = x² - 3x - 2x + 6 = x² - 5x + 6 = 0."
+        }
+      ]
+    }
+  ]

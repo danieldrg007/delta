@@ -1,0 +1,113 @@
+[
+    {
+      "id": "alg-u4-l1",
+      "title": "Factor Común",
+      "content": "<h3>¿Qué es Factorizar?</h3><p>Factorizar es reescribir una expresión algebraica como una <strong>multiplicación</strong> de factores simples.</p><h3>Caso 1: Factor Común Monomio</h3><p>Es el \"paso cero\" de toda factorización. Buscas el Máximo Común Divisor (MCD) de los números y las letras que se repiten con el <strong>menor exponente</strong>.</p><p><em>Ejemplo:</em> Factorizar $4x^3 + 6x^2$</p><ul><li>MCD de 4 y 6 es <strong>2</strong>.</li><li>Letra común: $x$. Menor exponente: $x^2$.</li><li>Factor común: $2x^2$.</li><li>Dividimos cada término: $4x^3/2x^2 = 2x$ y $6x^2/2x^2 = 3$.</li></ul><p><strong>Resultado:</strong> $2x^2(2x + 3)$.</p>",
+      "quiz": [
+        {
+          "question": "Factoriza la expresión: 5x + 15",
+          "options": ["5(x + 3)", "5(x + 15)", "x(5 + 15)", "3(x + 5)"],
+          "correct": 0,
+          "explanation": "El factor común numérico es 5. Dividimos: 5x/5=x, 15/5=3. Resultado: 5(x+3)."
+        },
+        {
+          "question": "¿Cuál es el factor común de: a²b + ab²?",
+          "options": ["a²b²", "ab", "a+b", "a"],
+          "correct": 1,
+          "explanation": "Ambos términos tienen 'a' y 'b'. Tomamos los de menor exponente (ambos a la 1). Factor común: ab."
+        },
+        {
+          "question": "Al factorizar 3x² - 6x, obtenemos:",
+          "options": ["3x(x - 2)", "3(x² - 2)", "x(3x - 6)", "3x(x + 2)"],
+          "correct": 0,
+          "explanation": "MCD de 3 y 6 es 3. Variable común x. Factor: 3x. Resto: x - 2."
+        },
+        {
+          "question": "¿Cuál es el primer paso para factorizar cualquier polinomio?",
+          "options": ["Buscar diferencia de cuadrados", "Buscar factor común", "Sacar raíz cuadrada", "Agrupar términos"],
+          "correct": 1,
+          "explanation": "Siempre se debe verificar primero si existe un factor común antes de aplicar otros métodos."
+        },
+        {
+          "question": "Factoriza: -2x - 4",
+          "options": ["-2(x + 2)", "2(x - 2)", "-2(x - 2)", "-2(x + 4)"],
+          "correct": 0,
+          "explanation": "Podemos sacar el -2 como factor común. -2x/-2 = x y -4/-2 = +2. Resultado: -2(x + 2)."
+        }
+      ]
+    },
+    {
+      "id": "alg-u4-l2",
+      "title": "Diferencia de Cuadrados y TCP",
+      "content": "<h3>Diferencia de Cuadrados</h3><p>Se reconoce porque son <strong>dos términos</strong> restándose y ambos tienen raíz cuadrada exacta.</p><ul><li><strong>Fórmula:</strong> $a^2 - b^2 = (a+b)(a-b)$.</li><li><em>Ejemplo:</em> $x^2 - 25$. Raíces: $x$ y $5$. Resultado: $(x+5)(x-5)$.</li></ul><h3>Trinomio Cuadrado Perfecto (TCP)</h3><p>Son <strong>tres términos</strong>. El primero y el último tienen raíz exacta y son positivos.</p><ul><li><strong>Prueba:</strong> La raíz del primero por la raíz del tercero por 2, debe dar el término de en medio.</li><li><strong>Fórmula:</strong> $a^2 \\pm 2ab + b^2 = (a \\pm b)^2$.</li><li><em>Ejemplo:</em> $x^2 + 6x + 9 = (x+3)^2$.</li></ul>",
+      "quiz": [
+        {
+          "question": "Factoriza: x² - 81",
+          "options": ["(x - 9)²", "(x + 9)(x - 9)", "(x + 81)(x - 81)", "No se puede factorizar"],
+          "correct": 1,
+          "explanation": "Es una diferencia de cuadrados. La raíz de x² es x, la raíz de 81 es 9. Resultado: binomios conjugados (x+9)(x-9)."
+        },
+        {
+          "question": "¿Cuál expresión es un Trinomio Cuadrado Perfecto?",
+          "options": ["x² + 5x + 6", "x² + 4x + 4", "x² - 9", "x² + 2x + 5"],
+          "correct": 1,
+          "explanation": "x² tiene raíz x, 4 tiene raíz 2. El doble producto 2(x)(2) = 4x, que coincide con el término central."
+        },
+        {
+          "question": "La factorización de x² + 10x + 25 es:",
+          "options": ["(x + 5)²", "(x + 10)²", "(x + 5)(x - 5)", "(x + 25)²"],
+          "correct": 0,
+          "explanation": "Es un TCP. Raíz de x²=x, raíz de 25=5. Signo positivo. Resultado: (x+5)²."
+        },
+        {
+          "question": "Factoriza: 4x² - 9",
+          "options": ["(2x - 3)²", "(2x + 3)(2x - 3)", "(4x + 3)(4x - 3)", "(2x + 9)(2x - 9)"],
+          "correct": 1,
+          "explanation": "Diferencia de cuadrados. Raíz de 4x² es 2x. Raíz de 9 es 3. Conjugados: (2x+3)(2x-3)."
+        },
+        {
+          "question": "¿Cómo se factoriza x² + 100?",
+          "options": ["(x + 10)(x - 10)", "(x + 10)²", "No es diferencia de cuadrados", "(x + 50)²"],
+          "correct": 2,
+          "explanation": "Una SUMA de cuadrados no se puede factorizar en los números reales. Solo la diferencia (resta)."
+        }
+      ]
+    },
+    {
+      "id": "alg-u4-l3",
+      "title": "Trinomios de la forma x² + bx + c",
+      "content": "<h3>El Método de 'Tanteo' o 'Tijeras'</h3><p>Se usa cuando tenemos tres términos y el primero (cuadrático) tiene coeficiente 1.</p><p><strong>Regla:</strong> Busca dos números que:</p><ol><li><strong>Multiplicados</strong> den el tercer término ($c$).</li><li><strong>Sumados (o restados)</strong> den el segundo término ($b$).</li></ol><p><em>Ejemplo:</em> Factorizar $x^2 + 5x + 6$.<br>Buscamos números que multiplicados den 6 y sumados den 5.<br>Son 3 y 2.<br><strong>Resultado:</strong> $(x + 3)(x + 2)$.</p>",
+      "quiz": [
+        {
+          "question": "Factoriza x² + 7x + 12",
+          "options": ["(x + 3)(x + 4)", "(x + 6)(x + 2)", "(x + 12)(x + 1)", "(x - 3)(x - 4)"],
+          "correct": 0,
+          "explanation": "Buscamos números que multiplicados den 12 y sumados 7. Son 3 y 4."
+        },
+        {
+          "question": "Encuentra los factores de x² - 5x + 6",
+          "options": ["(x - 3)(x - 2)", "(x + 3)(x + 2)", "(x - 6)(x + 1)", "(x + 6)(x - 1)"],
+          "correct": 0,
+          "explanation": "Multiplicados deben dar +6 (positivos o negativos iguales) y sumados -5. Deben ser -3 y -2."
+        },
+        {
+          "question": "Factoriza x² - 2x - 15",
+          "options": ["(x - 5)(x + 3)", "(x + 5)(x - 3)", "(x - 15)(x + 1)", "(x - 3)(x - 2)"],
+          "correct": 0,
+          "explanation": "Multiplicados -15 (signos distintos) y sumados -2 (el mayor debe ser negativo). Son -5 y +3."
+        },
+        {
+          "question": "¿Qué signos tendrán los binomios si factorizamos x² + bx - c?",
+          "options": ["Iguales (+)(+)", "Iguales (-)(-)", "Distintos (+)(-)", "Depende de x"],
+          "correct": 2,
+          "explanation": "Si el tercer término (c) es negativo, los números deben tener signos contrarios para que su multiplicación sea negativa."
+        },
+        {
+          "question": "Factoriza: m² - 9m + 20",
+          "options": ["(m - 4)(m - 5)", "(m + 4)(m + 5)", "(m - 10)(m + 2)", "(m - 2)(m - 10)"],
+          "correct": 0,
+          "explanation": "Multiplicados dan +20 y sumados -9. Los números son -4 y -5."
+        }
+      ]
+    }
+  ]

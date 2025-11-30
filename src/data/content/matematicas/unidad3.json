@@ -1,0 +1,113 @@
+[
+    {
+      "id": "mat-u3-l1",
+      "title": "Divisibilidad y Números Primos",
+      "content": "<h3>Criterios de Divisibilidad</h3><p>Para saber si un número se puede dividir exactamente entre otro sin hacer la operación larga, usamos los <strong>Criterios de Divisibilidad</strong>:</p><ul><li><strong>Divisibilidad entre 2:</strong> El número termina en 0 o cifra par (2, 4, 6, 8).</li><li><strong>Divisibilidad entre 3:</strong> La suma de sus dígitos es múltiplo de 3 (Ejemplo: 51 &rarr; 5+1=6, sí es divisible).</li><li><strong>Divisibilidad entre 5:</strong> El número termina en 0 o 5.</li></ul><h3>Números Primos y Compuestos</h3><p>Es vital distinguir estos dos tipos:</p><ul><li><strong>Número Primo:</strong> Solo tiene dos divisores exactos: el 1 y él mismo (Ej: 2, 3, 5, 7, 11). <em>Nota: El 1 no es primo.</em></li><li><strong>Número Compuesto:</strong> Tiene más de dos divisores (Ej: 4, 6, 9, 15).</li></ul>",
+      "quiz": [
+        {
+          "question": "¿Cuál de los siguientes números es divisible entre 3?",
+          "options": ["124", "51", "40", "29"],
+          "correct": 1,
+          "explanation": "Sumamos los dígitos de 51: 5 + 1 = 6. Como 6 es múltiplo de 3, el 51 es divisible entre 3."
+        },
+        {
+          "question": "El número 2 es el único número primo que es:",
+          "options": ["Impar", "Par", "Negativo", "Divisible entre 3"],
+          "correct": 1,
+          "explanation": "El 2 es el único número par que es primo. Todos los demás pares son divisibles entre 2, por lo que son compuestos."
+        },
+        {
+          "question": "Para que un número sea divisible entre 5 debe terminar en:",
+          "options": ["1 o 3", "Cifra par", "0 o 5", "Solo 5"],
+          "correct": 2,
+          "explanation": "El criterio del 5 establece que el número debe terminar en 0 o en 5."
+        },
+        {
+          "question": "¿Por qué el número 1 NO se considera primo?",
+          "options": ["Porque es impar", "Porque solo tiene un divisor", "Porque es muy pequeño", "Sí es primo"],
+          "correct": 1,
+          "explanation": "Un número primo debe tener exactamente dos divisores diferentes (el 1 y él mismo). El 1 solo tiene un divisor (él mismo)."
+        },
+        {
+          "question": "Selecciona el número compuesto:",
+          "options": ["13", "19", "21", "17"],
+          "correct": 2,
+          "explanation": "21 es compuesto porque tiene más divisores aparte de 1 y 21 (también se divide entre 3 y 7)."
+        }
+      ]
+    },
+    {
+      "id": "mat-u3-l2",
+      "title": "Descomposición en Factores Primos",
+      "content": "<h3>Factorización de un Número</h3><p>Cualquier número compuesto se puede expresar como una multiplicación de números primos. A esto se le llama <strong>Descomposición Factorial</strong>.</p><p><strong>Método:</strong></p><ol><li>Divide el número entre el primo más pequeño posible (inicia con 2).</li><li>Si se puede, anota el resultado y divide de nuevo.</li><li>Si no, pasa al siguiente primo (3, 5, 7...) hasta que el resultado sea 1.</li></ol><p><strong>Ejemplo con 144:</strong><br>144 / 2 = 72<br>72 / 2 = 36<br>36 / 2 = 18<br>18 / 2 = 9<br>9 / 3 = 3<br>3 / 3 = 1<br>Resultado: 144 = 2^4 x 3^2</p>",
+      "quiz": [
+        {
+          "question": "Al descomponer 72 en factores primos, el resultado es:",
+          "options": ["2^3 x 3^2", "2^2 x 3^3", "8 x 9", "2 x 36"],
+          "correct": 0,
+          "explanation": "72 entre 2 es 36, entre 2 es 18, entre 2 es 9, entre 3 es 3, entre 3 es 1. (Tres veces el 2 y dos veces el 3)."
+        },
+        {
+          "question": "¿Cuál es el primer número primo que debemos probar al descomponer cualquier número par?",
+          "options": ["1", "2", "3", "5"],
+          "correct": 1,
+          "explanation": "Si el número es par, siempre será divisible entre 2, que es el primer número primo."
+        },
+        {
+          "question": "La descomposición prima de 105 es:",
+          "options": ["5 x 21", "15 x 7", "3 x 5 x 7", "3 x 35"],
+          "correct": 2,
+          "explanation": "105 no tiene mitad. Tercera de 105=35. Quinta de 35=7. Séptima de 7=1. Factores: 3, 5 y 7."
+        },
+        {
+          "question": "¿Qué significa factorizar un número?",
+          "options": ["Sumarlo", "Restarlo", "Expresarlo como producto de números primos", "Dividirlo entre cero"],
+          "correct": 2,
+          "explanation": "Factorizar es reescribir un número como una multiplicación (producto) de sus factores primos."
+        },
+        {
+          "question": "Si un número termina en 5, obligatoriamente uno de sus factores primos es:",
+          "options": ["2", "3", "5", "10"],
+          "correct": 2,
+          "explanation": "Por criterio de divisibilidad, todo número terminado en 5 es divisible entre 5."
+        }
+      ]
+    },
+    {
+      "id": "mat-u3-l3",
+      "title": "MCD y mcm",
+      "content": "<h3>Mínimo Común Múltiplo (mcm)</h3><p>Es el número más pequeño que es múltiplo de todos los números dados. Se usa principalmente para <strong>sumar fracciones</strong> con diferente denominador.</p><ul><li><strong>Regla:</strong> Se multiplican los factores primos comunes y no comunes con su mayor exponente. (En la tabla, se divide hasta llegar a 1 en todas las columnas).</li></ul><h3>Máximo Común Divisor (MCD)</h3><p>Es el divisor más grande que comparten los números. Se usa para <strong>simplificar fracciones</strong>.</p><ul><li><strong>Regla:</strong> Se multiplican solo los factores primos comunes con su menor exponente. (En la tabla, solo se divide si el primo divide a TODOS los números a la vez).</li></ul>",
+      "quiz": [
+        {
+          "question": "¿Cuál es el mínimo común múltiplo (mcm) de 4 y 6?",
+          "options": ["24", "12", "2", "10"],
+          "correct": 1,
+          "explanation": "Múltiplos de 4: 4, 8, 12... Múltiplos de 6: 6, 12... El menor que se repite es 12."
+        },
+        {
+          "question": "Para calcular el MCD de 18 y 24, ¿qué factores usamos?",
+          "options": ["Todos los factores", "Solo los factores comunes", "Los factores no comunes", "El mayor factor"],
+          "correct": 1,
+          "explanation": "El MCD se forma multiplicando únicamente los factores primos que dividen a todos los números simultáneamente."
+        },
+        {
+          "question": "El MCD de 18 y 24 es:",
+          "options": ["6", "3", "12", "2"],
+          "correct": 0,
+          "explanation": "Divisores comunes de ambos: 2 y 3. Multiplicamos 2 x 3 = 6."
+        },
+        {
+          "question": "Si el Máximo Común Divisor de dos números es 1, se dice que son:",
+          "options": ["Primos relativos", "Primos gemelos", "Pares", "Compuestos"],
+          "correct": 0,
+          "explanation": "Cuando dos números no comparten ningún divisor más que el 1, son primos relativos entre sí."
+        },
+        {
+          "question": "Calcula el mcm de 3, 4 y 5:",
+          "options": ["12", "20", "60", "15"],
+          "correct": 2,
+          "explanation": "Al no tener factores comunes entre los tres, se multiplican: 3 x 4 x 5 = 60."
+        }
+      ]
+    }
+  ]

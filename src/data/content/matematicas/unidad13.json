@@ -1,0 +1,113 @@
+[
+    {
+      "id": "alg-u6-l1",
+      "title": "Solución de Ecuaciones Lineales",
+      "content": "<h3>¿Qué es una Ecuación?</h3><p>Es una igualdad entre dos expresiones que contiene una o más incógnitas. Resolverla significa encontrar el valor de $x$ que hace verdadera la igualdad.</p><h3>Reglas de Despeje (Operaciones Inversas)</h3><p>El objetivo es dejar la $x$ sola. Lo que mueves de un lado al otro del signo igual (=) pasa con su operación contraria:</p><ul><li>Si suma ($+$), pasa restando ($-$).</li><li>Si resta ($-$), pasa sumando ($+$).</li><li>Si multiplica ($\\cdot$), pasa dividiendo ($/$).</li><li>Si divide ($/$), pasa multiplicando ($\\cdot$).</li></ul><p><em>Ejemplo:</em> $5x - 3 = 12$ <br>1. El 3 pasa sumando: $5x = 12 + 3 \\rightarrow 5x = 15$.<br>2. El 5 pasa dividiendo: $x = 15/5 \\rightarrow x = 3$.</p>",
+      "quiz": [
+        {
+          "question": "Resuelve la ecuación: 3x + 5 = 14",
+          "options": ["x = 3", "x = 9", "x = -3", "x = 6.3"],
+          "correct": 0,
+          "explanation": "Pasamos el 5 restando: 3x = 14 - 5 -> 3x = 9. Pasamos el 3 dividiendo: x = 9/3 -> x = 3."
+        },
+        {
+          "question": "Si x - 8 = -10, ¿cuánto vale x?",
+          "options": ["-18", "-2", "2", "18"],
+          "correct": 1,
+          "explanation": "El -8 pasa sumando: x = -10 + 8. Signos diferentes se restan y queda el signo del mayor: x = -2."
+        },
+        {
+          "question": "Despeja x en: 2x = 0",
+          "options": ["x = 2", "x = -2", "x = 0", "No tiene solución"],
+          "correct": 2,
+          "explanation": "El 2 pasa dividiendo: x = 0/2. Cero dividido entre cualquier número es 0."
+        },
+        {
+          "question": "¿Cuál es el primer paso para resolver 4x/3 = 8?",
+          "options": ["Restar 4", "Dividir entre 8", "Multiplicar por 3", "Restar 3"],
+          "correct": 2,
+          "explanation": "El 3 está dividiendo a todo el lado izquierdo, por lo que debe pasar multiplicando al otro lado primero."
+        },
+        {
+          "question": "En la ecuación -x = 5, el valor de x es:",
+          "options": ["5", "-5", "0", "1/5"],
+          "correct": 1,
+          "explanation": "Multiplicamos toda la ecuación por -1 para cambiar el signo de la x. x = -5."
+        }
+      ]
+    },
+    {
+      "id": "alg-u6-l2",
+      "title": "Signos de Agrupación y Fracciones",
+      "content": "<h3>Ecuaciones con Paréntesis</h3><p>Primero debes eliminar los paréntesis aplicando la propiedad distributiva (multiplicar el número de afuera por los de adentro) y luego simplificar términos semejantes.</p><p><em>Ejemplo:</em> $2(x+3) = 10 \\rightarrow 2x + 6 = 10$.</p><h3>Ecuaciones Fraccionarias</h3><p>El truco para no sufrir con fracciones es <strong>multiplicar toda la ecuación por el Mínimo Común Múltiplo (mcm)</strong> de los denominadores. Esto elimina las fracciones en un solo paso.</p>",
+      "quiz": [
+        {
+          "question": "Resuelve: 2(x - 3) = 8",
+          "options": ["x = 5", "x = 7", "x = 4", "x = 11"],
+          "correct": 1,
+          "explanation": "Multiplicamos: 2x - 6 = 8. Despejamos: 2x = 14. Dividimos: x = 7."
+        },
+        {
+          "question": "Resuelve la ecuación: x/2 + x/3 = 5",
+          "options": ["x = 1", "x = 5", "x = 6", "x = 30"],
+          "correct": 2,
+          "explanation": "MCM de 2 y 3 es 6. Multiplicamos todo por 6: 3x + 2x = 30 -> 5x = 30 -> x = 6."
+        },
+        {
+          "question": "En la ecuación 3 - (x + 1) = 5, el primer paso es:",
+          "options": ["Sumar 1 y 3", "Cambiar los signos dentro del paréntesis", "Restar 5", "Dividir por 3"],
+          "correct": 1,
+          "explanation": "El signo menos afecta al paréntesis: 3 - x - 1 = 5. Simplificando: 2 - x = 5."
+        },
+        {
+          "question": "¿Cuál es el valor de x si 5(x + 1) = 5x + 5?",
+          "options": ["0", "5", "No tiene solución", "Infinitas soluciones"],
+          "correct": 3,
+          "explanation": "Al desarrollar queda 5x + 5 = 5x + 5. Esto es una identidad, válida para cualquier valor real de x."
+        },
+        {
+          "question": "Despeja x en: x/4 = x/2 - 1",
+          "options": ["x = 4", "x = -4", "x = 2", "x = 1"],
+          "correct": 0,
+          "explanation": "Multiplicamos por 4 (MCM): x = 2x - 4. Pasamos x restando: x - 2x = -4 -> -x = -4 -> x = 4."
+        }
+      ]
+    },
+    {
+      "id": "alg-u6-l3",
+      "title": "Problemas de Aplicación (Edades y Números)",
+      "content": "<h3>Del Español al Matemático</h3><p>La parte más difícil para muchos es plantear la ecuación. Usa esta guía de traducción:</p><ul><li><strong>Un número:</strong> $x$</li><li><strong>El doble de un número:</strong> $2x$</li><li><strong>Un número aumentado en 5:</strong> $x + 5$</li><li><strong>Tres números consecutivos:</strong> $x, x+1, x+2$</li></ul><h3>Problemas de Edades</h3><p>Si te dicen \"dentro de 5 años\", sumas 5. Si dicen \"hace 3 años\", restas 3.<br><em>Ejemplo:</em> La edad de Juan ($x$) dentro de 10 años será el doble de su edad actual. <br>Ecuación: $x + 10 = 2x$.</p>",
+      "quiz": [
+        {
+          "question": "La suma de tres números enteros consecutivos es 33. ¿Cuáles son?",
+          "options": ["9, 10, 11", "10, 11, 12", "11, 12, 13", "30, 31, 32"],
+          "correct": 1,
+          "explanation": "Ecuación: x + (x+1) + (x+2) = 33. 3x + 3 = 33 -> 3x = 30 -> x = 10. Los números son 10, 11 y 12."
+        },
+        {
+          "question": "\"El triple de un número disminuido en 4 es igual a 20\". La ecuación es:",
+          "options": ["3x - 4 = 20", "3(x - 4) = 20", "x/3 - 4 = 20", "4 - 3x = 20"],
+          "correct": 0,
+          "explanation": "Triple de un número (3x), disminuido en 4 (-4), es igual a 20 (=20)."
+        },
+        {
+          "question": "Ana tiene el doble de edad que Luis. Si suman 30 años, ¿cuántos tiene Luis?",
+          "options": ["10", "20", "15", "5"],
+          "correct": 0,
+          "explanation": "Luis = x, Ana = 2x. Suma: x + 2x = 30 -> 3x = 30 -> x = 10. Luis tiene 10 años."
+        },
+        {
+          "question": "La suma de dos números es 50 y su diferencia es 10. ¿Cuáles son?",
+          "options": ["25 y 25", "30 y 20", "40 y 10", "35 y 15"],
+          "correct": 1,
+          "explanation": "Sistema simple o lógica: x + y = 50, x - y = 10. Sumando ambas: 2x = 60 -> x = 30. Entonces y = 20."
+        },
+        {
+          "question": "Si al doble de mi dinero le sumo $100, tengo $500. ¿Cuánto dinero tengo?",
+          "options": ["$300", "$250", "$200", "$150"],
+          "correct": 2,
+          "explanation": "Ecuación: 2x + 100 = 500. 2x = 400. x = 200."
+        }
+      ]
+    }
+  ]

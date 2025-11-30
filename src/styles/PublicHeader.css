@@ -1,0 +1,81 @@
+.public-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+  gap: 1rem;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.public-header .brand a {
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+.public-header .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #334155;
+}
+
+.public-header a {
+  color: #0366d6;
+  text-decoration: none;
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
+}
+
+.public-header a:hover {
+  background: rgba(3,102,214,0.08);
+}
+
+.public-header .sep {
+  color: #94a3b8;
+  margin: 0 0.25rem;
+}
+
+.public-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+  gap: 1rem;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.public-header .brand a {
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+.public-header .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #334155;
+}
+
+.public-header a {
+  color: #0366d6;
+  text-decoration: none;
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
+}
+
+.public-header a:hover {
+  background: rgba(3,102,214,0.08);
+}
+
+.public-header .sep {
+  color: #94a3b8;
+  margin: 0 0.25rem;
+}

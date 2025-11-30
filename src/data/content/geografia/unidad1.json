@@ -1,0 +1,12 @@
+﻿[
+  {
+    "id": "geo-u1-l1",
+    "title": "Introducción a Geografía",
+    "content": "<h3>Bienvenido a Geografía</h3><p>Esta es la primera lección de la unidad 1. Aquí aprenderás los conceptos básicos.</p>",
+    "quiz": {
+      "question": "¿Entendiste la introducción?",
+      "options": ["Sí, totalmente", "No", "Más o menos", "Tal vez"],
+      "correct": 0
+    }
+  }
+]

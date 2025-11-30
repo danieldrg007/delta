@@ -1,0 +1,947 @@
+[
+  {
+    "id": "hm-01",
+    "subject": "Habilidad Matemática",
+    "question": "Encuentra el número que falta en la sucesión: 49, 62, 77, ___, 113, 134.",
+    "options": ["99", "104", "94", "100"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hm-02",
+    "subject": "Habilidad Matemática",
+    "question": "Identifica el número que continúa en la sucesión: -100, -10, -1, ___",
+    "options": ["-0.01", "-0.1", "0.01", "0.1"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hm-03",
+    "subject": "Habilidad Matemática",
+    "question": "Los números de la sucesión 3, 7, 11, 15, 19... se incrementan de cuatro en cuatro. Los de la sucesión 1, 8, 15, 22, 29... se incrementan de siete en siete. El número 15 es común. ¿Cuál es el próximo número común?",
+    "options": ["23", "24", "36", "43"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hm-04",
+    "subject": "Habilidad Matemática",
+    "question": "¿Qué números continúan en la sucesión? 1, 2, 3, 4, 5, 8, ___, ___",
+    "options": ["7, 16", "9, 15", "11, 14", "8, 11"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "hm-05",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 58 PDF] En la siguiente sucesión de imágenes, ¿cuántos cuadrados formarán la figura número 11?",
+    "options": ["45", "66", "78", "55"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hm-06",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 58 PDF] De acuerdo con la serie, ¿cuál es la figura que sigue?",
+    "options": ["Opción A", "Opción B", "Opción C", "Opción D"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hm-07",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 59 PDF] Identifica la octava figura de la siguiente serie.",
+    "options": ["Opción A", "Opción B", "Opción C", "Opción D"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hm-08",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 59 PDF] ¿Cuál es la imagen que completa la siguiente serie?",
+    "options": ["Opción A", "Opción B", "Opción C", "Opción D"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hm-09",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 60 PDF] Señala cuál sería la representación de la siguiente estructura, si se le observara desde arriba.",
+    "options": ["Opción A", "Opción B", "Opción C", "Opción D"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hm-10",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 60 PDF] ¿Cuál es la figura que sigue en la secuencia?",
+    "options": ["Opción A", "Opción B", "Opción C", "Opción D"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hm-11",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 60 PDF] ¿Cuántos cuadros contiene la figura?",
+    "options": ["8", "11", "12", "10"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hm-12",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 60 PDF] Identifica la figura con la que se completa un cubo de 3x3x3 cubitos.",
+    "options": ["Opción A", "Opción B", "Opción C", "Opción D"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hm-13",
+    "subject": "Habilidad Matemática",
+    "question": "En una granja donde sólo hay caballos y gallinas, el dueño cuenta 116 patas y 37 cabezas, calcula cuántos animales hay de cada tipo.",
+    "options": ["19 caballos y 18 gallinas", "21 caballos y 16 gallinas", "16 caballos y 21 gallinas", "20 caballos y 17 gallinas"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hm-14",
+    "subject": "Habilidad Matemática",
+    "question": "La suma de dos números es 22 y su producto es 57. Indica cuáles son esos números.",
+    "options": ["11, 11", "9, 13", "3, 19", "5, 17"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hm-15",
+    "subject": "Habilidad Matemática",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 60 PDF] ¿Cuál es el número que falta en la matriz numérica?",
+    "options": ["44", "46", "48", "50"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hm-16",
+    "subject": "Habilidad Matemática",
+    "question": "Considerando que el número de bacterias en cierto cultivo se duplica cada tres minutos, si hay 28 bacterias a las 9:00 am, ¿a qué hora habrá 224?",
+    "options": ["9:30 am", "9:15 am", "9:03 pm", "9:09 am"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "bio-17",
+    "subject": "Ciencias I (Biología)",
+    "question": "Todos los seres vivos poseen una estructura denominada:",
+    "options": ["tejido", "núcleo", "célula", "desmosoma"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "bio-18",
+    "subject": "Ciencias I (Biología)",
+    "question": "En México diariamente se pierde un número importante de especies debido a la acción del hombre. De estas actividades, ¿cuál pone en riesgo la biodiversidad?",
+    "options": ["Introducción de especies exóticas", "Incendios provocados", "Ecoturismo", "Caza deportiva"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "bio-19",
+    "subject": "Ciencias I (Biología)",
+    "question": "La estrategia que se propone para que las generaciones actuales se comprometan con el mantenimiento de los recursos naturales y garanticen su satisfacción en el futuro se denomina:",
+    "options": ["Desarrollo sustentable", "Mejoramiento del cultivo intensivo", "Desarrollo biotecnológico", "Revolución verde"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "bio-20",
+    "subject": "Ciencias I (Biología)",
+    "question": "La producción industrial de _____ representa un avance en ciencia y tecnología para la salud humana.",
+    "options": ["sacarosa", "colágeno", "insulina", "almidón"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "bio-21",
+    "subject": "Ciencias I (Biología)",
+    "question": "A través de la _____ algunos organismos autótrofos transforman la energía luminosa en energía química liberando oxígeno.",
+    "options": ["regulación", "fotosíntesis", "respiración", "oxidación"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "bio-22",
+    "subject": "Ciencias I (Biología)",
+    "question": "Es la suma de reacciones químicas en la célula, donde se utilizan moléculas alimenticias para transferir su energía al ATP.",
+    "options": ["Fotosíntesis", "Respiración", "Homeostasis", "Anabolismo"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "bio-23",
+    "subject": "Ciencias I (Biología)",
+    "question": "Dentro del ciclo del carbono, la _____ permite la fijación de este elemento de la atmósfera a la biósfera; mientras que, en sentido contrario, la liberación de este elemento de la biósfera a la atmósfera se lleva a cabo por la _____.",
+    "options": ["fotosíntesis - respiración", "fermentación - fotosíntesis", "respiración - fotosíntesis", "fotosíntesis - quimiosíntesis"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "bio-24",
+    "subject": "Ciencias I (Biología)",
+    "question": "La anemia es una enfermedad causada por la falta de hierro; por ello, una acción que debe realizarse para proveer al cuerpo de este mineral es:",
+    "options": ["consumir alimentos con vitamina C", "consumir abundantes lípidos", "tener una dieta equilibrada", "tomar diariamente dos litros de agua"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "bio-25",
+    "subject": "Ciencias I (Biología)",
+    "question": "Para prevenir enfermedades respiratorias causadas por la contaminación ambiental, es recomendable:",
+    "options": ["evitar sitios con aglomeraciones", "protegerse cerrando puertas y ventanas", "utilizar sistema de calefacción", "eludir el consumo de líquidos en abundancia"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "bio-26",
+    "subject": "Ciencias I (Biología)",
+    "question": "Tipo de reproducción que disminuye los riesgos de extinción.",
+    "options": ["Externa", "Interna", "Sexual", "Asexual"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "bio-27",
+    "subject": "Ciencias I (Biología)",
+    "question": "Al igual que el SIDA, ¿cuál de estas enfermedades de transmisión sexual (ETS) es causada por un virus?",
+    "options": ["Sífilis", "Candidiasis", "Gonorrea", "Papiloma humano"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "bio-28",
+    "subject": "Ciencias I (Biología)",
+    "question": "Son unidades que se ubican en los cromosomas, específicamente en el sitio denominado locus.",
+    "options": ["Genes", "Centrómeros", "Nucleótidos", "Intrones"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "esp-29",
+    "subject": "Español",
+    "question": "Las fichas bibliográficas sirven para:",
+    "options": [
+      "localizar y conservar información",
+      "enumerar y jerarquizar oraciones",
+      "citar y ordenar párrafos",
+      "recopilar y organizar ideas"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "esp-30",
+    "subject": "Español",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 63 PDF] Identifica el tema principal del cuadro sinóptico mostrado.",
+    "options": ["Categoría semántica", "Enunciado bimembre", "Categoría gramatical", "Enunciado unimembre"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "esp-31",
+    "subject": "Español",
+    "question": "Analiza los párrafos del texto sobre Biología (ver pag. 64). ¿Cuál plantea el asunto del texto expositivo?",
+    "options": ["Párrafo IV", "Párrafo I", "Párrafo II", "Párrafo III"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "esp-32",
+    "subject": "Español",
+    "question": "Elige las oraciones que usan nexos que introducen ideas: (Ver oraciones en pag. 64)",
+    "options": ["I y III", "II y IV", "II y V", "III y V"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "esp-33",
+    "subject": "Español",
+    "question": "Selecciona el enunciado cuyo nexo sirve para encadenar argumentos.",
+    "options": ["Trabaja para pagar sus estudios.", "Es demasiado inteligente, pero flojo.", "Es indudable que tiene miedo.", "Es tan terco que todo le sale mal."],
+    "correctAnswer": 1
+  },
+  {
+    "id": "esp-34",
+    "subject": "Español",
+    "question": "Selecciona el enunciado que expresa una jerarquización.",
+    "options": ["Es indispensable que termines el ensayo de literatura mexicana.", "El italiano como el francés son lenguas romances.", "La razón más importante por la que estudio es para ganar una beca.", "No logro agradarte por más que me esfuerce."],
+    "correctAnswer": 2
+  },
+  {
+    "id": "esp-35",
+    "subject": "Español",
+    "question": "Función que desempeñan la coma y el punto y seguido en el párrafo: 'Presten atención a las indicaciones, debemos resolver todo con eficacia. Ustedes lograrán resolver el problema...'",
+    "options": ["Destacar complementos", "Separar oraciones", "Delimitar vocativos", "Citar enumeraciones"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "esp-36",
+    "subject": "Español",
+    "question": "Lee los enunciados: 'Aprender, tener experiencia y actuar, hacen al hombre superior.', 'El verdadero vivir es más que nacer, crecer, reproducirse y morir.'. Identifica el uso de la coma.",
+    "options": ["En enumeraciones, para separar sustantivos, adjetivos, verbos y frases.", "Para presentar una oración explicativa.", "Antes de conjunciones adversativas.", "En las enumeraciones de diferentes clases de sentidos."],
+    "correctAnswer": 0
+  },
+  {
+    "id": "esp-37",
+    "subject": "Español",
+    "question": "¿A qué tipo de texto corresponde el siguiente ejemplo? 'El asombro forma parte de la naturaleza humana... Gaston Bachelard habla del asombro como la capacidad de maravillarse...'",
+    "options": ["Poético", "Literario", "Filosófico", "Histórico"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "esp-38",
+    "subject": "Español",
+    "question": "Lee el texto 'Los secretos del abuelo' (Pag. 65). Identifica la aposición, el adjetivo y el participio dentro de las frases subrayadas.",
+    "options": ["Aposición, adjetivo, participio", "Adjetivo, aposición, participio", "Adjetivo, participio, aposición", "Aposición, participio, adjetivo"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "esp-39",
+    "subject": "Español",
+    "question": "Elige los verbos que dan significado coherente al texto sobre Madonna y Elton John: 'El portal The Hollywood Reporter _____ cómo fue el encuentro en el que ambos cantantes _____ una reconciliación'.",
+    "options": ["describe - logran", "describiría - lograrían", "describirá - lograrían", "describió - lograron"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "esp-40",
+    "subject": "Español",
+    "question": "Selecciona el ejemplo de texto publicitario donde se exageran las cualidades de un producto.",
+    "options": ["'Yo sin Bic, no puedo vivir'.", "'Mejor, mejora, Mejoral'.", "'Por su rico sabor casero, Tía Rosa'.", "'Con el cariño de siempre, Bimbo'."],
+    "correctAnswer": 0
+  },
+  {
+    "id": "quim-41",
+    "subject": "Ciencias III (Química)",
+    "question": "Son dos propiedades físicas de los gases.",
+    "options": [
+      "Difusibilidad y volumen propio",
+      "Volumen definido y maleabilidad",
+      "Volumen y forma indefinida",
+      "Forma indefinida y maleabilidad"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "quim-42",
+    "subject": "Ciencias III (Química)",
+    "question": "¿Qué propiedades extensivas te permiten cuantificar los materiales?",
+    "options": ["Masa y volumen", "Temperatura y densidad", "Densidad y solubilidad", "Masa y solubilidad"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "quim-43",
+    "subject": "Ciencias III (Química)",
+    "question": "Identifica la propiedad que se conserva en la siguiente ecuación química: N2(g) + 3H2(g) -> 2NH3(g) + 92.4kJ",
+    "options": ["Temperatura", "Masa", "Volumen", "Presión"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "quim-44",
+    "subject": "Ciencias III (Química)",
+    "question": "Cuando dos sustancias A y B se ponen en contacto y pierden sus propiedades originales, formando algo que no se puede separar por medios físicos, han formado:",
+    "options": ["un compuesto", "una mezcla heterogénea", "un elemento", "una mezcla homogénea"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "quim-45",
+    "subject": "Ciencias III (Química)",
+    "question": "Los electrones externos de los átomos determinan:",
+    "options": ["el tamaño del átomo", "su estado de agregación", "el número de orbitales", "su capacidad de combinación"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "quim-46",
+    "subject": "Ciencias III (Química)",
+    "question": "El sodio Na, con número atómico 11 y número de masa 23 tiene ___ protones y ___ neutrones.",
+    "options": ["11 - 12", "11 - 23", "12 - 11", "23 - 11"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "quim-47",
+    "subject": "Ciencias III (Química)",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 67 PDF] ¿Cuál es la estructura de Lewis correcta para el sodio?",
+    "options": ["Na (con dos puntos)", "Na (con un punto)", "Na (con tres puntos)", "Na (con cuatro puntos)"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "quim-48",
+    "subject": "Ciencias III (Química)",
+    "question": "El azufre tiene 6 electrones de valencia. Por lo tanto es un:",
+    "options": ["no metal", "semimetal", "metal", "metaloide"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "quim-49",
+    "subject": "Ciencias III (Química)",
+    "question": "Al formarse la sal cloruro de sodio (NaCl), el sodio transfiere un electrón al cloro. ¿Qué tipo de enlace presentan?",
+    "options": ["Covalente polar", "Iónico", "Covalente no polar", "Metálico"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "quim-50",
+    "subject": "Ciencias III (Química)",
+    "question": "Elige la opción correspondiente a un cambio químico:",
+    "options": ["Un resorte se estira cuando se jala", "Un papel se quema al exponerlo al fuego", "La sal se disuelve en agua", "El yodo se sublima al ser calentado"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "quim-51",
+    "subject": "Ciencias III (Química)",
+    "question": "¿Qué compuesto sólido se produce durante la reacción: Ca(s) + 2H2O(l) -> Ca(OH)2(s) + H2(g)?",
+    "options": ["Ca", "H2O", "Ca(OH)2", "H2"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "quim-52",
+    "subject": "Ciencias III (Química)",
+    "question": "Sustancia de sabor agrio, que cambia el papel tornasol a rojo.",
+    "options": ["Sosa cáustica", "Limpiador para pisos", "Detergente", "Vinagre"],
+    "correctAnswer": 3
+  },
+
+  {
+    "id": "hist-53",
+    "subject": "Historia",
+    "question": "Principales causas de la expansión de Europa durante el siglo XVI.",
+    "options": [
+      "Los avances científicos y tecnológicos, el abaratamiento de los productos de Asia y el fortalecimiento del feudalismo.",
+      "La caída de Constantinopla, la necesidad de nuevas rutas con Asia y la consolidación de las monarquías nacionales.",
+      "El aumento de la actividad comercial, el dominio político de la Iglesia católica y la promoción de nuevas ideas eclesiásticas.",
+      "El auge del Humanismo y la burguesía, la aparición de nuevas ideas sobre la forma de la tierra y el deseo europeo de conquista."
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hist-54",
+    "subject": "Historia",
+    "question": "Proceso que dio como resultado el crecimiento de las ciudades en Alemania, Estados Unidos e Inglaterra durante el siglo XIX.",
+    "options": ["Revolución Industrial", "Imperialismo", "Liberalismo económico", "Mercantilismo"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "hist-55",
+    "subject": "Historia",
+    "question": "La guerra de Trincheras es una etapa del desarrollo de la:",
+    "options": ["Primera Guerra Mundial", "guerra ruso-japonesa", "guerra franco-prusiana", "Segunda Guerra Mundial"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "hist-56",
+    "subject": "Historia",
+    "question": "Relaciona cada país con la ideología de la época de entreguerras: I.Alemania, II.Rusia, III.Italia con a.Socialismo, b.Fascismo, c.Nacional-Socialismo.",
+    "options": ["I:a - II:b - III:c", "I:b - II:c - III:a", "I:c - II:b - III:a", "I:c - II:a - III:b"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hist-57",
+    "subject": "Historia",
+    "question": "Suceso que da inicio a la etapa final de la Segunda Guerra Mundial, que culminó con la ocupación de Berlín y la derrota de Alemania.",
+    "options": ["Ataque japonés a Pearl Harbor", "Desembarco de Normandía", "Ataque nuclear a Japón", "Ofensiva de la Unión Soviética"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hist-58",
+    "subject": "Historia",
+    "question": "Avance tecnológico que revolucionó la educación en el siglo XXI.",
+    "options": ["Televisión educativa", "Pizarrón blanco", "Libros impresos", "Internet"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hist-59",
+    "subject": "Historia",
+    "question": "Máximo tribunal de la Corona española en el virreinato de la Nueva España.",
+    "options": ["Cabildos", "Intendencias", "Consejo de Indias", "Real Audiencia"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hist-60",
+    "subject": "Historia",
+    "question": "La restauración de la Constitución de Cádiz en España contribuyó a la consumación de la Independencia de México porque:",
+    "options": ["la Corona licenció las tropas", "el ejército y la Iglesia temían que abolieran sus fueros", "surgió el plan de Iturbide", "liberaron insurgentes"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hist-61",
+    "subject": "Historia",
+    "question": "El Partido Liberal Mexicano fue un decidido opositor al régimen:",
+    "options": ["maderista", "porfirista", "huertista", "juarista"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hist-62",
+    "subject": "Historia",
+    "question": "Los cristeros criticaron a Plutarco Elías Calles por la aplicación del artículo 3° constitucional, ya que:",
+    "options": ["redujo el papel social de la Iglesia", "reconoció la diversidad cultural", "canceló derechos jurídicos", "negó a la Iglesia la posibilidad de proveer educación"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hist-63",
+    "subject": "Historia",
+    "question": "Son autores mexicanos del siglo XX, cuyas obras han sido de gran aporte cultural.",
+    "options": ["Joaquín Fernández de Lizardi y Guillermo Prieto", "Francisco Zarco y Justo Sierra", "Octavio Paz y Carlos Fuentes", "Francisco Xavier Clavijero y Fernando Alva Ixtlilxóchitl"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hist-64",
+    "subject": "Historia",
+    "question": "La desincorporación de entidades públicas es una de las características propias del:",
+    "options": ["populismo", "estado de bienestar", "neoliberalismo", "corporativismo"],
+    "correctAnswer": 2
+  },
+
+  {
+    "id": "mat-65",
+    "subject": "Matemáticas",
+    "question": "Resuelve la siguiente operación: 2 × [1850 - (-1250)] ÷ 5 =",
+    "options": [
+      "-1240",
+      "1240",
+      "990",
+      "-990"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "mat-66",
+    "subject": "Matemáticas",
+    "question": "Juan decidió vender dulces y para comenzar invirtió $900 pesos, ¿cuál habrá sido su venta si su ganancia fue del 10%?",
+    "options": ["$100", "$990", "$90", "$1,000"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "mat-67",
+    "subject": "Matemáticas",
+    "question": "Una alberca se llena en 10 horas y se vacía en 6 horas. Si se llena durante 8 horas y después la vaciamos durante 1 hora. Indica qué porcentaje de la alberca está lleno.",
+    "options": ["96.6%", "85%", "63.3%", "90%"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "mat-68",
+    "subject": "Matemáticas",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 70 PDF] Determina el área de una caja sin tapa con base cuadrada (lado x) y una altura de 6 cm.",
+    "options": ["6x^2", "x^2 + 24x", "x^2 + 12x", "2x^2 + 24x"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "mat-69",
+    "subject": "Matemáticas",
+    "question": "En un Club, el costo de la membresía anual es de $900.00 y el acceso al gimnasio $30.00 por hora. Si Pedro dispone de $1,500.00, ¿cuántas horas podría ejercitar?",
+    "options": ["20", "13", "80", "50"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "mat-70",
+    "subject": "Matemáticas",
+    "question": "Si un cuadrado mide 2b + 5 en cada uno de sus lados, ¿cuál de las siguientes expresiones representa el área de dicho cuadrado? (Nota: El PDF dice '2b+5' pero opciones usan 'x')",
+    "options": ["2x^2 - 20x + 25", "4x^2 - 25", "4x^2 + 20x + 25", "4x^2 + 25"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "mat-71",
+    "subject": "Matemáticas",
+    "question": "Tres integrantes de una familia contribuyen anualmente con $102,000. Sus edades son 20, 22 y 26 años. Si la aportación es proporcional a su edad, ¿cuánto aporta cada uno?",
+    "options": ["20=$30k, 22=$39k, 26=$33k", "20=$33k, 22=$30k, 26=$39k", "20=$30k, 22=$33k, 26=$39k", "20=$39k, 22=$33k, 26=$30k"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "mat-72",
+    "subject": "Matemáticas",
+    "question": "Si el costo de un kilo de carne en 2010 fue de $120 y en 2015 el incremento fue de 250%, ¿cuál es el precio en 2015?",
+    "options": ["$150", "$420", "$300", "$450"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "mat-73",
+    "subject": "Matemáticas",
+    "question": "¿Cuál es el espacio muestral del proceso aleatorio de lanzar dos monedas al aire, si C=cara y R=cruz?",
+    "options": ["{(C,C), (R,R)}", "{(C,C), (C,R), (R,C), (R,R)}", "{(C,R), (R,C)}", "{(C,C), (C,R), (R,R)}"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "mat-74",
+    "subject": "Matemáticas",
+    "question": "Se tienen tres segmentos: a=9, b=7 y c=12. Las condiciones que deben cumplir para formar un triángulo son:",
+    "options": ["a+b>c, a+c<b, b+c>a", "a+b>c, a+c>b, b+c>a", "a+b<c, a+c>b, b+c>a", "a+b<c, a+c<b, b+c>a"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "mat-75",
+    "subject": "Matemáticas",
+    "question": "El diámetro de la rueda de una bicicleta es de 63 cm. Indica la distancia que recorre la rueda en una vuelta completa. (Pi = 3.14)",
+    "options": ["6,231.33 cm", "197.82 cm", "98.91 cm", "12,462.66 cm"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "mat-76",
+    "subject": "Matemáticas",
+    "question": "[REQUIERE IMAGEN: Ver Pag. 71 PDF] Indica el área de la parte sombreada de la figura (Trapecio rectángulo).",
+    "options": ["8 cm²", "6 cm²", "10 cm²", "27 cm²"],
+    "correctAnswer": 1
+  },
+
+  {
+    "id": "hv-77",
+    "subject": "Habilidad Verbal",
+    "question": "(Basado en la lectura 'Abrir un libro...' Pag 70) Las dos primeras dificultades que se presentan al leer un libro son:",
+    "options": [
+      "la iluminación inadecuada y distractores",
+      "la postura incómoda y la extensión del texto",
+      "el contenido poco ameno",
+      "la estructura de las líneas"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hv-78",
+    "subject": "Habilidad Verbal",
+    "question": "(Basado en la lectura 'Abrir un libro...') El autor ejemplifica sus ideas con:",
+    "options": ["relatos de amigos", "vivencias de familiares", "experiencias personales", "fragmentos literarios"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hv-79",
+    "subject": "Habilidad Verbal",
+    "question": "(Basado en la lectura 'Abrir un libro...') El autor se identifica con José Agustín porque:",
+    "options": ["lo conoce hace muchos años", "fueron a la misma escuela", "les gustan los mismos autores", "usan el mismo lenguaje"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hv-80",
+    "subject": "Habilidad Verbal",
+    "question": "(Basado en la lectura 'Abrir un libro...') La puerta equivocada a la que se refiere el autor es:",
+    "options": ["la edad del lector", "el lugar elegido", "la extensión del texto", "la obra obligada"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hv-81",
+    "subject": "Habilidad Verbal",
+    "question": "(Basado en la lectura 'Las cuatro edades' Pag 71) El enunciado 'La tierra que no había sido labrada, producía mieses...' se refiere a que la tierra:",
+    "options": ["producía abundantes frutos sin ser labrada", "producía abundantes alimentos al ser labrada", "producía abundantes manjares al ser labrada", "producía malos frutos"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "hv-82",
+    "subject": "Habilidad Verbal",
+    "question": "(Basado en la lectura 'Las cuatro edades') Se puede concluir que la lectura habla de la _____ del hombre y la _____ de la naturaleza.",
+    "options": ["perfección - bondad", "discordia - abundancia", "imperfección - explotación", "justicia - explotación"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hv-83",
+    "subject": "Habilidad Verbal",
+    "question": "(Basado en la lectura 'Las cuatro edades') Los hombres en la Edad de Hierro vivían en:",
+    "options": ["ambiente de paz", "refugios y disfrutando", "desacuerdos y trabajando con poco esfuerzo", "desacuerdos y explotando en demasía la tierra"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hv-84",
+    "subject": "Habilidad Verbal",
+    "question": "Selecciona el par de palabras con relación ANÁLOGA a: POSTRE - COMIDA",
+    "options": ["nudo - cuento", "epílogo - libro", "prólogo - novela", "índice - revista"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hv-85",
+    "subject": "Habilidad Verbal",
+    "question": "Selecciona el par de palabras con relación ANÁLOGA a: CANAS - VEJEZ",
+    "options": ["niño - belleza", "humo - fuego", "nubes - hielo", "adulto - sabiduría"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "hv-86",
+    "subject": "Habilidad Verbal",
+    "question": "Selecciona el par de palabras con relación ANÁLOGA a: PROFESOR - ESCUELA",
+    "options": ["biólogo - naturaleza", "ingeniero - laboratorio", "enfermera - hospital", "licenciado - industria"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hv-87",
+    "subject": "Habilidad Verbal",
+    "question": "Sustituye con un ANTÓNIMO la palabra en mayúsculas: OCIO",
+    "options": ["Reposo", "Diversión", "Actividad", "Distracción"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hv-88",
+    "subject": "Habilidad Verbal",
+    "question": "Sustituye con un ANTÓNIMO: El tejón es un mamífero carnicero CORRIENTE en Europa.",
+    "options": ["Exótico", "Común", "Rechazado", "Despreciable"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "hv-89",
+    "subject": "Habilidad Verbal",
+    "question": "Sustituye con un ANTÓNIMO: Programas de FOMENTO y protección ambiental.",
+    "options": ["Moderación", "Estímulo", "Detención", "Empuje"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "hv-90",
+    "subject": "Habilidad Verbal",
+    "question": "Sustituye con un SINÓNIMO: Ante la prensa, el actor se JACTÓ de ganar el premio Óscar.",
+    "options": ["felicitó", "aplaudió", "reservó", "vanaglorió"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "hv-91",
+    "subject": "Habilidad Verbal",
+    "question": "Sustituye con un SINÓNIMO: Los juicios que emitió eran DISPARATADOS.",
+    "options": ["Engañosos", "Absurdos", "Atrevidos", "Estúpidos"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "geo-93",
+    "subject": "Geografía",
+    "question": "Es una reducción a escala de la Tierra, en donde la red de meridianos y paralelos no se deforma.",
+    "options": [
+      "Plano",
+      "Croquis",
+      "Globo terráqueo",
+      "Mapa"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "hv-92",
+    "subject": "Habilidad Verbal",
+    "question": "Elige la opción que contenga un par de SINÓNIMOS.",
+    "options": ["Súplica - ruego", "Maldad - bondad", "Paupérrimo - triste", "Compañía - soledad"],
+    "correctAnswer": 0
+  },
+
+ 
+  {
+    "id": "geo-94",
+    "subject": "Geografía",
+    "question": "El GPS es útil para _____ objetos en la superficie terrestre.",
+    "options": ["fotografiar", "medir", "analizar", "localizar"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "geo-95",
+    "subject": "Geografía",
+    "question": "Las masas de agua y aire se desplazan en el hemisferio norte en sentido de las manecillas del reloj... esto se debe al movimiento de:",
+    "options": ["nutación", "rotación", "traslación", "precesión"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "geo-96",
+    "subject": "Geografía",
+    "question": "La presencia de volcanes nos demuestra que en el interior del planeta hay:",
+    "options": ["erosión", "intemperismo", "actividad endógena", "sedimentación de materiales"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "geo-97",
+    "subject": "Geografía",
+    "question": "Factores que influyen en la distribución de los climas.",
+    "options": ["Latitud y altitud", "Temperatura y presión", "Presión y latitud", "Temperatura y viento"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "geo-98",
+    "subject": "Geografía",
+    "question": "Condiciones generadas por los asentamientos humanos irregulares en las áreas urbanas.",
+    "options": ["Exceso de fuentes de trabajo...", "Calles sin pavimentar, drenaje ineficiente y riesgo de derrumbes", "Calles sin pavimentar, escuela cercanas...", "Exceso de fuentes de trabajo..."],
+    "correctAnswer": 1
+  },
+  {
+    "id": "geo-99",
+    "subject": "Geografía",
+    "question": "Región de México importante por la explotación de petróleo.",
+    "options": ["Península de Yucatán", "Llanura costera del Golfo", "Sierra Madre del Sur", "Depresión del Balsas"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "geo-100",
+    "subject": "Geografía",
+    "question": "Puertos turísticos de México ubicados en las costas del Océano Pacífico.",
+    "options": ["Acapulco y Veracruz", "Mazatlán y Huatulco", "Veracruz y Cancún", "Mazatlán y Cancún"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "geo-101",
+    "subject": "Geografía",
+    "question": "Región que concentra la economía más grande del mundo y sus miembros presentan menos desigualdades.",
+    "options": ["TLCAN", "Unión Europea", "Mercosur", "TTP"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "geo-102",
+    "subject": "Geografía",
+    "question": "Continente donde se encuentran la Alhambra y el Partenón, monumentos Patrimonio de la Humanidad.",
+    "options": ["África", "América", "Asia", "Europa"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "geo-103",
+    "subject": "Geografía",
+    "question": "La multiculturalidad se define como _____ entre los miembros de una comunidad, mientras que en la interculturalidad se manifiesta la conducta de _____.",
+    "options": ["respeto - intransigencia", "tolerancia - abuso", "indiferencia - tolerancia", "respeto - tolerancia"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "geo-104",
+    "subject": "Geografía",
+    "question": "País europeo donde se prevé a futuro la separación de la región de Cataluña.",
+    "options": ["Italia", "Portugal", "Francia", "España"],
+    "correctAnswer": 3
+  },
+
+  
+  {
+    "id": "fis-105",
+    "subject": "Ciencias II (Física)",
+    "question": "[REQUIERE IMAGEN: Ver Pags. 75 y 76 PDF] Un auto deportivo lleva una velocidad constante de 180 Km/h, considerando que parte de reposo, ¿qué gráfica relaciona la distancia que recorre con respecto al tiempo?",
+    "options": [
+      "Gráfica A",
+      "Gráfica B",
+      "Gráfica C",
+      "Gráfica D"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "fis-106",
+    "subject": "Ciencias II (Física)",
+    "question": "Un objeto sin una fuerza interna que lo impulse, posee una aceleración constante de 9.8 m/s² al momento de partir desde el reposo. ¿Qué tipo de movimiento se ha descrito?",
+    "options": ["En caída libre", "Rectilíneo uniforme", "Circular uniforme", "Armónico simple"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fis-107",
+    "subject": "Ciencias II (Física)",
+    "question": "Un niño sentado en un carro deslizador en reposo cae hacia atrás cuando alguien jala el móvil hacia delante; esto sucede a consecuencia de la:",
+    "options": ["segunda Ley de Newton", "primera Ley de Newton", "Ley de gravitación universal", "tercera Ley de Newton"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fis-108",
+    "subject": "Ciencias II (Física)",
+    "question": "El objeto A pesa el doble que el objeto B. ¿Cuál es la relación entre las masas de los dos objetos?",
+    "options": ["Mismo valor", "Masa de A es el doble que B", "Masa de A es un cuarto de B", "Masa de B es el cuadrado de A"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fis-109",
+    "subject": "Ciencias II (Física)",
+    "question": "El polo norte magnético de la Tierra atrae al polo:",
+    "options": ["sur magnético de la aguja de la brújula", "negativo eléctrico de la aguja", "neutro de la aguja", "positivo eléctrico de la aguja"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fis-110",
+    "subject": "Ciencias II (Física)",
+    "question": "Con base en los postulados de la teoría cinética, un gas ideal debe:",
+    "options": ["estar a temperatura ambiente", "permanecer en condiciones normales", "tener muy baja densidad sin interacción entre sus partículas", "permanecer con temperatura constante"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "fis-111",
+    "subject": "Ciencias II (Física)",
+    "question": "La presión de gas es causada por:",
+    "options": ["el calentamiento de las moléculas", "las moléculas que golpean las paredes del recipiente", "las moléculas que golpean otras moléculas", "las moléculas que reaccionan"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fis-112",
+    "subject": "Ciencias II (Física)",
+    "question": "Un gato hidráulico es accionado con una fuerza de 100 N sobre el pistón de entrada. Si levanta un peso de 10,000 N y el área de salida es de 25 cm², ¿de cuánto debe ser el área de entrada?",
+    "options": ["2.50 cm²", "0.25 cm²", "4.0 cm²", "0.40 cm²"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fis-113",
+    "subject": "Ciencias II (Física)",
+    "question": "De acuerdo con su capacidad para conducir corriente eléctrica, los metales son:",
+    "options": ["buenos conductores", "superconductores", "semi-conductores", "malos conductores"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fis-114",
+    "subject": "Ciencias II (Física)",
+    "question": "La distancia entre dos crestas sucesivas es la:",
+    "options": ["longitud de onda", "frecuencia", "energía", "amplitud"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fis-115",
+    "subject": "Ciencias II (Física)",
+    "question": "Un tipo de radiación electromagnética que se utiliza en las cirugías para saturar heridas, son los rayos:",
+    "options": ["alfa", "beta", "luminosos", "láser"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "fis-116",
+    "subject": "Ciencias II (Física)",
+    "question": "La descomposición por refracción de la luz solar en el espectro visible debido a la atmósfera terrestre genera el fenómeno llamado:",
+    "options": ["espejismo", "corona solar", "arcoíris", "halo solar"],
+    "correctAnswer": 2
+  },
+
+  {
+    "id": "fce-117",
+    "subject": "Formación Cívica y Ética",
+    "question": "¿Qué tipo de valor está contenido en el enunciado 'El trabajo dignifica a las personas'?",
+    "options": ["Laboral", "Moral", "Económico", "Político"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fce-118",
+    "subject": "Formación Cívica y Ética",
+    "question": "¿Qué tipo de valor está contenido en el enunciado 'El trabajo dignifica a las personas'?",
+    "options": [
+      "Laboral",
+      "Moral",
+      "Económico",
+      "Político"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fce-119",
+    "subject": "Formación Cívica y Ética",
+    "question": "La identidad _____ está compuesta de varios aspectos como nuestros valores y los valores del grupo al que pertenecemos.",
+    "options": ["física", "personal", "ideológica", "de género"],
+    "correctAnswer": 1
+  },
+
+  {
+    "id": "fce-120",
+    "subject": "Formación Cívica y Ética",
+    "question": "Modificar el tipo música que escucha, la forma de vestir y la ideología son ejemplos de cambios _____ en la adolescencia.",
+    "options": ["sociales", "económicos", "afectivos", "éticos"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fce-121",
+    "subject": "Formación Cívica y Ética",
+    "question": "Una persona acaricia a otra sin su consentimiento y la obliga a ver películas pornográficas. Esto es un ejemplo de:",
+    "options": ["abuso sexual", "violación", "maltrato", "acoso sexual"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fce-122",
+    "subject": "Formación Cívica y Ética",
+    "question": "María cumplió 18 años y acudió al Registro Nacional para obtener su credencial. Este es un ejemplo de responsabilidad ciudadana en la:",
+    "options": ["cultura", "democracia", "economía", "participación"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fce-123",
+    "subject": "Formación Cívica y Ética",
+    "question": "Elemento del Estado integrado por personas que buscan el bien común y respetan los derechos humanos.",
+    "options": ["Territorio", "Población", "Gobierno", "Autoridad"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fce-124",
+    "subject": "Formación Cívica y Ética",
+    "question": "Cuando los vecinos se reúnen en una asamblea o reunión comunitaria en la que expresan sus ideas a un dirigente, nos referimos a un hecho de participación:",
+    "options": ["social", "ciudadana", "solidaria", "convencional"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "fce-125",
+    "subject": "Formación Cívica y Ética",
+    "question": "Una característica del voto democrático es que:",
+    "options": ["ninguna persona debe estar sujeta a presión o amenaza", "todos los votantes pueden identificarse con credencial", "algunos individuos pueden participar en eventos de apoyo", "cualquier persona tiene la facultad de resolver problemas"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fce-126",
+    "subject": "Formación Cívica y Ética",
+    "question": "Los medios de comunicación cumplen con una función social cuando promueven:",
+    "options": ["el consumo de alcohol", "el consumo de productos milagrosos", "la venta de cigarros", "el uso del condón para prevenir embarazos"],
+    "correctAnswer": 3
+  },
+  {
+    "id": "fce-127",
+    "subject": "Formación Cívica y Ética",
+    "question": "Cuidar las áreas verdes, levantar heces, separar basura son acciones relacionadas con:",
+    "options": ["lograr una mejor calidad de vida", "desarrollar conciencia moral", "pertenecer a grupos de cuidado", "responder a la influencia social"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "fce-128",
+    "subject": "Formación Cívica y Ética",
+    "question": "Rocío quiere ir de fiesta pero no tiene permiso por calificaciones y cuarto sucio. Según la resolución de conflictos, ¿qué pasos debe seguir? (I. Escuchar padres, III. Acordar solución ganar-ganar...)",
+    "options": ["I y V", "III y V", "II y IV", "I y III"],
+    "correctAnswer": 3
+  }
+]

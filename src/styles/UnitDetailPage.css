@@ -1,0 +1,190 @@
+/* src/styles/UnitDetailPage.css */
+
+.detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* --- HERO HEADER (NUEVO DISEÑO) --- */
+.unit-hero {
+  /* Gradiente Azul "Delta" */
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  border-radius: 24px;
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.4); /* Sombra azulada */
+  margin-bottom: 40px;
+}
+
+.back-nav-btn {
+  background: rgba(255, 255, 255, 0.2); /* Semitransparente */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 16px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  margin-bottom: 25px;
+  backdrop-filter: blur(5px);
+}
+
+.back-nav-btn:hover {
+  background: white;
+  color: #1e3a8a;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; /* Alineado abajo para que el icono no estorbe */
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin: 0 0 10px 0;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  max-width: 550px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+/* Metadatos (Iconos pequeños) */
+.unit-meta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 8px 16px;
+  border-radius: 12px;
+  width: fit-content;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.meta-divider {
+  width: 1px;
+  height: 15px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Icono Gigante de Fondo */
+.hero-icon {
+  color: white;
+  opacity: 0.1; /* Muy sutil */
+  position: absolute;
+  right: -20px;
+  bottom: -30px;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+/* --- LISTA DE LECCIONES --- */
+.section-title {
+  font-size: 1.4rem;
+  color: #1e293b;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.lessons-list-modern {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.lesson-card-modern {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  background: white;
+  padding: 18px 24px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.lesson-card-modern:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px -5px rgba(0,0,0,0.06);
+  border-color: #3b82f6;
+}
+
+/* Número de lección */
+.lesson-index {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #cbd5e1; /* Gris claro */
+  margin-right: 25px;
+  min-width: 30px;
+}
+
+.lesson-card-modern:hover .lesson-index {
+  color: #3b82f6; /* Se ilumina al hover */
+}
+
+/* Info */
+.lesson-details h4 {
+  margin: 0 0 6px 0;
+  font-size: 1.05rem;
+  color: #334155;
+}
+
+/* Etiqueta "Disponible" */
+.status-pill {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #15803d;
+  background: #dcfce7;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+/* Botón Play */
+.play-icon {
+  color: #cbd5e1;
+  transition: color 0.2s;
+}
+
+.lesson-card-modern:hover .play-icon {
+  color: #3b82f6;
+  fill: #3b82f6; /* Relleno sólido al hover */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .unit-hero { padding: 30px 20px; }
+  .hero-text h1 { font-size: 2rem; }
+  .hero-icon { display: none; }
+  .lesson-card-modern { padding: 15px; gap: 15px; }
+  .lesson-index { font-size: 1rem; margin-right: 10px; }
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }

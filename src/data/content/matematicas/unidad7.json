@@ -1,0 +1,113 @@
+[
+    {
+      "id": "mat-u7-l1",
+      "title": "Notación Científica",
+      "content": "<h3>Manejo de Cantidades Grandes y Pequeñas</h3><p>La notación científica sirve para escribir números muy grandes o muy pequeños usando potencias de 10. La forma es $a \\times 10^n$, donde $1 \\leq a < 10$.</p><ul><li><strong>Punto a la izquierda:</strong> El exponente es <strong>positivo</strong> (números grandes).<br>Ej: $3,000,000 = 3 \\times 10^6$.</li><li><strong>Punto a la derecha:</strong> El exponente es <strong>negativo</strong> (números pequeños).<br>Ej: $0.0005 = 5 \\times 10^{-4}$.</li></ul><h3>Operaciones</h3><p><strong>Multiplicación:</strong> Multiplica los coeficientes y <strong>suma</strong> los exponentes.<br>$(2\\times10^3)(3\\times10^2) = 6\\times10^5$.</p><p><strong>División:</strong> Divide los coeficientes y <strong>resta</strong> los exponentes.<br>$(8\\times10^5) / (2\\times10^2) = 4\\times10^3$.</p>",
+      "quiz": [
+        {
+          "question": "Expresa 0.000032 en notación científica:",
+          "options": ["3.2 x 10^5", "3.2 x 10^-5", "32 x 10^-6", "0.32 x 10^-4"],
+          "correct": 1,
+          "explanation": "Recorremos el punto 5 lugares a la derecha para dejar el 3.2. Al mover a la derecha, el exponente es negativo (-5)."
+        },
+        {
+          "question": "El resultado de (3 x 10^4) * (2 x 10^3) es:",
+          "options": ["6 x 10^12", "5 x 10^7", "6 x 10^7", "6 x 10^1"],
+          "correct": 2,
+          "explanation": "Multiplicamos coeficientes (3*2=6) y sumamos exponentes (4+3=7). Resultado: 6 x 10^7."
+        },
+        {
+          "question": "Al dividir (9 x 10^-2) entre (3 x 10^-5), obtenemos:",
+          "options": ["3 x 10^3", "3 x 10^-7", "3 x 10^-3", "27 x 10^3"],
+          "correct": 0,
+          "explanation": "Dividimos 9/3 = 3. Restamos exponentes: -2 - (-5) = -2 + 5 = 3. Resultado: 3 x 10^3."
+        },
+        {
+          "question": "¿Qué número representa 1.5 x 10^2?",
+          "options": ["150", "1500", "0.015", "15"],
+          "correct": 0,
+          "explanation": "El exponente 2 positivo indica mover el punto 2 lugares a la derecha: 1.5 -> 15 -> 150."
+        },
+        {
+          "question": "Para sumar notación científica, ¿qué condición es obligatoria?",
+          "options": ["Coeficientes iguales", "Exponentes iguales", "Exponentes negativos", "No se pueden sumar"],
+          "correct": 1,
+          "explanation": "Para sumar o restar, las potencias de 10 deben ser idénticas. Si no lo son, se deben ajustar primero."
+        }
+      ]
+    },
+    {
+      "id": "mat-u7-l2",
+      "title": "Introducción a los Logaritmos",
+      "content": "<h3>¿Qué es un Logaritmo?</h3><p>Es simplemente otra forma de escribir un exponente. La pregunta clave es: <em>¿A qué potencia debo elevar la base 'b' para obtener el número 'N'?</em></p><p><strong>Definición:</strong> $\\log_b N = a \\iff b^a = N$.</p><ul><li>$\\log_2 8 = 3$ porque $2^3 = 8$.</li><li>$\\log_{10} 100 = 2$ porque $10^2 = 100$.</li><li>$\\log_5 1 = 0$ porque $5^0 = 1$.</li></ul><p><strong>Tip:</strong> Si no ves la base escrita (ej. $\\log x$), se asume que es base 10 (Logaritmo Vulgar o de Briggs).</p>",
+      "quiz": [
+        {
+          "question": "Convierte la expresión exponencial 5^2 = 25 a forma logarítmica:",
+          "options": ["log_2 25 = 5", "log_5 25 = 2", "log_25 5 = 2", "log_5 2 = 25"],
+          "correct": 1,
+          "explanation": "La base (5) se mantiene como base del logaritmo. El exponente (2) es el resultado. log base 5 de 25 es 2."
+        },
+        {
+          "question": "Calcula el valor de log_3 27:",
+          "options": ["9", "3", "27", "81"],
+          "correct": 1,
+          "explanation": "¿A qué potencia elevo 3 para que me de 27? 3*3*3 = 27. La respuesta es 3."
+        },
+        {
+          "question": "Si log x = 3, ¿cuánto vale x? (Recuerda la base implícita)",
+          "options": ["30", "1000", "e^3", "300"],
+          "correct": 1,
+          "explanation": "Cuando no hay base escrita, es base 10. 10^3 = 1000."
+        },
+        {
+          "question": "¿Cuál es el valor de log_b 1?",
+          "options": ["1", "0", "b", "Indefinido"],
+          "correct": 1,
+          "explanation": "Cualquier base elevada a la potencia 0 da como resultado 1. Por lo tanto, el logaritmo de 1 siempre es 0."
+        },
+        {
+          "question": "La expresión log_2 32 = 5 es equivalente a:",
+          "options": ["5^2 = 32", "2^5 = 32", "32^2 = 5", "2^32 = 5"],
+          "correct": 1,
+          "explanation": "La base 2 elevada al resultado 5 debe dar el argumento 32."
+        }
+      ]
+    },
+    {
+      "id": "mat-u7-l3",
+      "title": "Propiedades de los Logaritmos",
+      "content": "<h3>Leyes para Simplificar</h3><p>Estas propiedades son vitales para resolver ecuaciones logarítmicas en el examen.</p><ul><li><strong>Producto:</strong> El logaritmo de una multiplicación es la suma de los logaritmos.<br>$\\log(A \\cdot B) = \\log A + \\log B$</li><li><strong>Cociente:</strong> El logaritmo de una división es la resta de los logaritmos.<br>$\\log(A / B) = \\log A - \\log B$</li><li><strong>Potencia:</strong> El exponente 'baja' a multiplicar.<br>$\\log(A^n) = n \\cdot \\log A$</li><li><strong>Raíz:</strong> La raíz pasa como divisor (fracción).<br>$\\log(\\sqrt[n]{A}) = \\frac{1}{n} \\log A$</li></ul>",
+      "quiz": [
+        {
+          "question": "Simplifica log(A) + log(B):",
+          "options": ["log(A+B)", "log(A/B)", "log(AB)", "log(A^B)"],
+          "correct": 2,
+          "explanation": "La suma de logaritmos de la misma base es igual al logaritmo del producto de sus argumentos."
+        },
+        {
+          "question": "¿Cómo se reescribe log(x^3) usando propiedades?",
+          "options": ["log(3x)", "3 log(x)", "(log x)^3", "log(x)/3"],
+          "correct": 1,
+          "explanation": "Propiedad de la potencia: el exponente 3 baja a multiplicar al logaritmo."
+        },
+        {
+          "question": "La expresión log(10/2) es igual a:",
+          "options": ["log 10 + log 2", "log 10 - log 2", "log 5", "5"],
+          "correct": 1,
+          "explanation": "Propiedad del cociente: log(A/B) = log A - log B. (Nota: log 5 es el valor numérico, pero la expansión correcta es la resta)."
+        },
+        {
+          "question": "Si log 2 = 0.3 y log 3 = 0.47, ¿cuánto es log 6?",
+          "options": ["0.141", "0.77", "0.6", "1.5"],
+          "correct": 1,
+          "explanation": "log 6 = log(2*3) = log 2 + log 3 = 0.3 + 0.47 = 0.77."
+        },
+        {
+          "question": "¿A qué es igual log_b b?",
+          "options": ["0", "1", "b", "b^2"],
+          "correct": 1,
+          "explanation": "¿A qué potencia elevas 'b' para obtener 'b'? A la 1."
+        }
+      ]
+    }
+  ]

@@ -1,0 +1,113 @@
+[
+    {
+      "id": "mat-u8-l1",
+      "title": "Razones y Proporciones",
+      "content": "<h3>Conceptos Básicos</h3><p>Para resolver problemas de comparación, necesitas dominar estos dos conceptos:</p><ul><li><strong>Razón:</strong> Es la comparación de dos cantidades mediante una división. Se escribe como fracción $a/b$ o como $a:b$. <br><em>Ejemplo:</em> Si en un salón hay 10 hombres y 20 mujeres, la razón es $10/20 = 1/2$ (hay 1 hombre por cada 2 mujeres).</li><li><strong>Proporción:</strong> Es la igualdad entre dos razones. Se escribe $\\frac{a}{b} = \\frac{c}{d}$.</li></ul><h3>Propiedad Fundamental</h3><p>En toda proporción, el producto de los extremos es igual al producto de los medios:</p><p>$$ a \\cdot d = b \\cdot c $$</p><p>Esta propiedad es la clave para despejar incógnitas (la base de la Regla de Tres).</p>",
+      "quiz": [
+        {
+          "question": "Una proporción es:",
+          "options": ["La suma de dos razones", "La igualdad de dos razones", "El producto de dos números", "Una fracción impropia"],
+          "correct": 1,
+          "explanation": "La definición matemática de proporción es la igualdad entre dos razones (a/b = c/d)."
+        },
+        {
+          "question": "En la proporción 2/5 = x/10, ¿cuánto vale x?",
+          "options": ["5", "2", "4", "20"],
+          "correct": 2,
+          "explanation": "Aplicamos producto cruzado: 2 * 10 = 20. Luego dividimos entre el que sobra (5). 20 / 5 = 4."
+        },
+        {
+          "question": "Si la razón de agua a arroz es 2:1, significa que:",
+          "options": ["Por cada 2 tazas de arroz hay 1 de agua", "Por cada 2 tazas de agua hay 1 de arroz", "Hay más arroz que agua", "La mezcla es 50% y 50%"],
+          "correct": 1,
+          "explanation": "El antecedente (2) corresponde al agua y el consecuente (1) al arroz."
+        },
+        {
+          "question": "¿Cuáles son los 'extremos' en la proporción a/b = c/d?",
+          "options": ["b y c", "a y d", "a y c", "b y d"],
+          "correct": 1,
+          "explanation": "Se llaman extremos a 'a' y 'd' (el primero y el último término), y medios a 'b' y 'c'."
+        },
+        {
+          "question": "Calcula la cuarta proporcional de 3, 6 y 4 (3/6 = 4/x):",
+          "options": ["12", "2", "8", "5"],
+          "correct": 0,
+          "explanation": "Aplicamos producto cruzado: 3 * x = 6 * 4, entonces 3x = 24, luego x = 8."
+        }
+      ]
+    },
+    {
+      "id": "mat-u8-l2",
+      "title": "Regla de Tres Simple",
+      "content": "<h3>Herramienta Universal</h3><p>La Regla de Tres nos permite encontrar un cuarto valor sabiendo tres. Existen dos tipos:</p><ul><li><strong>Directa:</strong> Si una cantidad aumenta, la otra <strong>también</strong> aumenta (Ej: Más boletos, más dinero).<br><em>Fórmula:</em> Multiplica cruzado y divide. $$ x = \\frac{b \\cdot c}{a} $$</li><li><strong>Inversa:</strong> Si una cantidad aumenta, la otra <strong>disminuye</strong> (Ej: Más trabajadores, menos tiempo).<br><em>Fórmula:</em> Multiplica lineal y divide. $$ x = \\frac{a \\cdot b}{c} $$</li></ul>",
+      "quiz": [
+        {
+          "question": "Si 3 libros cuestan $150, ¿cuánto cuestan 5 libros? (Regla Directa)",
+          "options": ["$300", "$200", "$250", "$450"],
+          "correct": 2,
+          "explanation": "Es directa (más libros, más costo). (5 * 150) / 3 = 750 / 3 = $250."
+        },
+        {
+          "question": "Si 4 obreros terminan una barda en 6 días, ¿cuánto tardarán 8 obreros? (Regla Inversa)",
+          "options": ["12 días", "3 días", "8 días", "2 días"],
+          "correct": 1,
+          "explanation": "Es inversa (doble de obreros, mitad de tiempo). Multiplicamos lineal: (4 * 6) = 24. Dividimos entre 8: 24 / 8 = 3 días."
+        },
+        {
+          "question": "¿Cuándo se aplica la Regla de Tres Inversa?",
+          "options": ["Cuando ambas cantidades aumentan", "Cuando una aumenta y la otra disminuye", "Siempre que hay dinero involucrado", "Nunca"],
+          "correct": 1,
+          "explanation": "Se usa en relaciones inversamente proporcionales (velocidad vs tiempo, obreros vs días)."
+        },
+        {
+          "question": "Un coche recorre 100km en 1 hora. ¿Cuánto tardará en recorrer 250km?",
+          "options": ["2 horas", "3.5 horas", "2.5 horas", "3 horas"],
+          "correct": 2,
+          "explanation": "Directa: (250 * 1) / 100 = 2.5 horas."
+        },
+        {
+          "question": "En la regla de tres directa, las operaciones son:",
+          "options": ["Multiplicación lineal y división", "Multiplicación cruzada y división", "Suma y resta", "División directa"],
+          "correct": 1,
+          "explanation": "Se multiplica el par cruzado conocido y se divide por el valor restante."
+        }
+      ]
+    },
+    {
+      "id": "mat-u8-l3",
+      "title": "Porcentajes (Tanto por ciento)",
+      "content": "<h3>¿Qué es el Porcentaje?</h3><p>El símbolo % significa 'partes por cada 100'. Es una forma de expresar una fracción con denominador 100.</p><ul><li>30% = 30/100 = 0.30</li><li>5% = 5/100 = 0.05</li></ul><h3>Cálculo Rápido</h3><p>Para calcular el $x\\%$ de una cantidad $N$:</p><p>$$ \\text{Resultado} = N \\cdot (0.x) $$</p><p><em>Ejemplo:</em> El 20% de 500 &rarr; $500 \\cdot 0.20 = 100$.</p>",
+      "quiz": [
+        {
+          "question": "Calcula el 15% de 200:",
+          "options": ["15", "30", "45", "20"],
+          "correct": 1,
+          "explanation": "Multiplicamos 200 por 0.15. (200 * 15) / 100 = 3000 / 100 = 30."
+        },
+        {
+          "question": "¿A qué decimal equivale el 5%?",
+          "options": ["0.5", "0.05", "5.0", "0.005"],
+          "correct": 1,
+          "explanation": "5% significa 5 de cada 100. 5/100 = 0.05."
+        },
+        {
+          "question": "Si un artículo de $100 tiene 20% de descuento, ¿cuánto pagarás?",
+          "options": ["$20", "$80", "$120", "$100"],
+          "correct": 1,
+          "explanation": "El descuento es $20 (20% de 100). Pagas la diferencia: 100 - 20 = $80."
+        },
+        {
+          "question": "¿Qué porcentaje es 50 de 200?",
+          "options": ["50%", "20%", "25%", "10%"],
+          "correct": 2,
+          "explanation": "Formamos la fracción 50/200. Simplificamos a 1/4. 1/4 en decimal es 0.25, que es el 25%."
+        },
+        {
+          "question": "El 50% del 50% de 100 es:",
+          "options": ["50", "25", "10", "1"],
+          "correct": 1,
+          "explanation": "50% de 100 es 50. Ahora sacamos el 50% de eso (de 50), que es 25."
+        }
+      ]
+    }
+  ]

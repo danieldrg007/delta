@@ -1,0 +1,113 @@
+[
+    {
+      "id": "alg-u7-l1",
+      "title": "Método de Reducción (Suma y Resta)",
+    "content": "<h3>El Método Más Rápido</h3><p>Para el examen, este es el método favorito. Consiste en sumar las dos ecuaciones verticalmente para <strong>eliminar</strong> una letra.</p><p><strong>Pasos:</strong></p><ol><li>Alinea las ecuaciones ($x$ con $x$, $y$ con $y$).</li><li>Si ninguna se elimina directo, multiplica una (o las dos) ecuaciones por un número para que una letra tenga el <strong>mismo coeficiente pero signo contrario</strong>.</li><li>Suma las ecuaciones y despeja la variable que queda.</li></ol><p><em>Ejemplo:</em><br>$x + y = 10$<br>$x - y = 2$<br>----------------<br>$2x = 12 \\rightarrow x = 6$. (Luego sustituyes: $6+y=10 \\rightarrow y=4$).</p>",
+    "quiz": [
+        {
+          "question": "Resuelve el sistema: x + y = 12, x - y = 4",
+          "options": ["x=8, y=4", "x=6, y=6", "x=10, y=2", "x=8, y=8"],
+          "correct": 0,
+          "explanation": "Sumamos verticalmente: 2x = 16 -> x=8. Sustituimos: 8+y=12 -> y=4."
+        },
+        {
+          "question": "En el sistema 2x + y = 7 y x - y = 2, ¿qué variable se elimina al sumar directo?",
+          "options": ["La x", "La y", "Ambas", "Ninguna"],
+          "correct": 1,
+          "explanation": "Tenemos +y en la primera y -y en la segunda. Al sumarlas se cancelan."
+        },
+        {
+          "question": "Para eliminar la 'x' en el sistema (3x + 2y = 10) y (x + y = 4), ¿por qué número multiplicas la segunda ecuación?",
+          "options": ["Por 3", "Por -3", "Por 2", "Por -2"],
+          "correct": 1,
+          "explanation": "Necesitamos que la segunda x sea -3x para cancelar con el 3x de arriba. Multiplicamos por -3."
+        },
+        {
+          "question": "Si sumamos dos ecuaciones y obtenemos 0 = 0, significa que:",
+          "options": ["No tiene solución", "Tiene solución única", "Tiene infinitas soluciones", "Hicimos algo mal"],
+          "correct": 2,
+          "explanation": "Si las variables desaparecen y llegamos a una verdad (0=0), las ecuaciones son equivalentes (la misma línea) y hay infinitas soluciones."
+        },
+        {
+          "question": "Encuentra 'y' en el sistema: 3x = 9, y = x - 1",
+          "options": ["y = 3", "y = 2", "y = 1", "y = 4"],
+          "correct": 1,
+          "explanation": "Primero despejamos x: x = 9/3 = 3. Luego sustituimos: y = 3 - 1 = 2."
+        }
+      ]
+    },
+    {
+      "id": "alg-u7-l2",
+      "title": "Método de Sustitución e Igualación",
+      "content": "<h3>Método de Sustitución</h3><p>Ideal cuando una letra ya está despejada o es fácil de despejar (tiene coeficiente 1).</p><ol><li>Despeja una letra en una ecuación (ej. $y = 10 - x$).</li><li><strong>Sustituye</strong> esa expresión en la <em>otra</em> ecuación.</li><li>Resuelve y regresa para hallar la otra variable.</li></ol><h3>Método de Igualación</h3><p>Se despeja la <strong>misma letra</strong> en ambas ecuaciones y se igualan los resultados.</p>",
+      "quiz": [
+        {
+          "question": "En el sistema y = 2x, x + y = 6, ¿cuál es el paso lógico para usar Sustitución?",
+          "options": ["Restar las ecuaciones", "Sustituir '2x' en lugar de la 'y' en la segunda ecuación", "Igualar a cero", "Graficar"],
+          "correct": 1,
+          "explanation": "Como ya sabemos que y vale 2x, ponemos 2x donde veamos la y en la segunda ecuación: x + (2x) = 6."
+        },
+        {
+          "question": "Si x = y + 2 y x = 3y - 4, al igualar obtenemos:",
+          "options": ["y + 2 = 3y - 4", "x + x = y + 3y", "2 = -4", "x = 0"],
+          "correct": 0,
+          "explanation": "Igualación: Como x es igual a ambas expresiones, entonces y + 2 debe ser igual a 3y - 4."
+        },
+        {
+          "question": "Resuelve por sustitución: x = 3, 2x + y = 10",
+          "options": ["y = 7", "y = 4", "y = 6", "y = 13"],
+          "correct": 1,
+          "explanation": "Sustituimos x por 3: 2(3) + y = 10 -> 6 + y = 10 -> y = 4."
+        },
+        {
+          "question": "¿Cuándo es más conveniente usar igualación?",
+          "options": ["Siempre", "Cuando la misma variable está despejada en ambas ecuaciones", "Cuando los coeficientes son grandes", "Nunca"],
+          "correct": 1,
+          "explanation": "Es el camino más directo si ya tienes, por ejemplo, x = ... y x = ... en ambas."
+        },
+        {
+          "question": "Solución del sistema: y = x, x + y = 20",
+          "options": ["10, 10", "20, 0", "15, 5", "12, 8"],
+          "correct": 0,
+          "explanation": "Si y es igual a x, entonces x + x = 20 -> 2x = 20 -> x = 10. Por tanto y = 10."
+        }
+      ]
+    },
+    {
+      "id": "alg-u7-l3",
+      "title": "Problemas de Aplicación Clásicos",
+      "content": "<h3>Traduciendo al Álgebra</h3><p>En el examen te pondrán texto. Debes plantear el sistema:</p><ul><li><strong>La suma de dos números es 25:</strong> $x + y = 25$</li><li><strong>Su diferencia es 5:</strong> $x - y = 5$</li><li><strong>En una granja hay gallinas (x) y conejos (y):</strong><ul><li>Cabezas (todos tienen 1): $x + y = \\text{total}$</li><li>Patas (gallinas 2, conejos 4): $2x + 4y = \\text{total patas}$</li></ul></li></ul>",
+      "quiz": [
+        {
+          "question": "La suma de dos números es 40 y su diferencia es 10. ¿Cuáles son?",
+          "options": ["20 y 20", "25 y 15", "30 y 10", "35 y 5"],
+          "correct": 1,
+          "explanation": "x+y=40, x-y=10. Sumamos: 2x=50 -> x=25. Entonces 25+y=40 -> y=15."
+        },
+        {
+          "question": "En un cine entraron 100 personas entre adultos (A) y niños (N). La ecuación es:",
+          "options": ["A - N = 100", "A + N = 100", "2A + N = 100", "AN = 100"],
+          "correct": 1,
+          "explanation": "El total de personas es la suma de la cantidad de adultos más la cantidad de niños."
+        },
+        {
+          "question": "Tengo monedas de $5 y de $10. En total tengo 10 monedas. Ecuación de cantidad:",
+          "options": ["5x + 10y = 10", "x + y = 10", "x - y = 10", "10x + 5y = 10"],
+          "correct": 1,
+          "explanation": "Si x es el número de monedas de 5 y y el de 10, la suma de los objetos (monedas) es x + y = 10."
+        },
+        {
+          "question": "...y el valor total es $80. Ecuación de valor:",
+          "options": ["x + y = 80", "5x + 10y = 80", "x/5 + y/10 = 80", "15(x+y) = 80"],
+          "correct": 1,
+          "explanation": "Multiplicamos la cantidad de monedas por su denominación: 5 pesos por cada x, más 10 pesos por cada y."
+        },
+        {
+          "question": "Dos números suman 15 y uno es el doble del otro. Sistema:",
+          "options": ["x+y=15, x=2y", "x+y=15, x=y+2", "x-y=15, x=2y", "x+y=15, x=y/2"],
+          "correct": 0,
+          "explanation": "La suma es x+y=15. 'Uno es el doble del otro' se traduce como x=2y."
+        }
+      ]
+    }
+  ]

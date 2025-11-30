@@ -1,0 +1,113 @@
+[
+    {
+      "id": "mat-u2-l1",
+      "title": "Suma y Resta de Números Enteros",
+      "content": "<h3>Reglas de los Signos en Suma y Resta</h3><p>Al operar con números enteros (positivos y negativos), olvida la frase 'menos por menos es más' (eso es solo para multiplicación). Usa estas reglas de oro:</p><ul><li><strong>Signos Iguales se suman:</strong> Si los números tienen el mismo signo, se suman sus valores absolutos y se conserva el signo. <br><em>Ejemplo:</em> $-5 - 3 = -8$ (Debo 5 y debo 3, debo 8).</li><li><strong>Signos Diferentes se restan:</strong> Si tienen signos distintos, al mayor le restas el menor y dejas el signo del número más grande. <br><em>Ejemplo:</em> $-9 + 4 = -5$ (El 9 es mayor que el 4, gana el negativo).</li></ul><p><strong>Conceptos Clave:</strong></p><ul><li><strong>Sustraendo y Minuendo:</strong> En la resta $a - b = c$, $a$ es el minuendo y $b$ el sustraendo.</li><li><strong>Valor Absoluto:</strong> Recuerda que $|-3| = 3$.</li></ul>",
+      "quiz": [
+        {
+          "question": "¿Cuál es el resultado de -5 - 1 - 3?",
+          "options": ["-8", "-9", "9", "8"],
+          "correct": 1,
+          "explanation": "Como todos tienen el mismo signo negativo, se suman sus valores (5+1+3=9) y se conserva el signo negativo: -9."
+        },
+        {
+          "question": "Al realizar la operación 9 - 7, el resultado lleva el signo positivo porque:",
+          "options": ["El 7 es impar", "El 9 tiene mayor valor absoluto", "Son números primos", "La resta siempre es positiva"],
+          "correct": 1,
+          "explanation": "En una resta, el resultado lleva el signo del número con mayor valor absoluto. Aquí |9| > |-7|."
+        },
+        {
+          "question": "¿Qué operación representa mejor: 'Debo $6000 y pago $2500'?",
+          "options": ["6000 + 2500", "-6000 - 2500", "-6000 + 2500", "6000 - 2500"],
+          "correct": 2,
+          "explanation": "Las deudas se representan con negativos (-6000) y los pagos o abonos con positivos (+2500)."
+        },
+        {
+          "question": "El resultado de -425 + 379 es:",
+          "options": ["-46", "46", "-804", "804"],
+          "correct": 0,
+          "explanation": "Signos diferentes se restan (425 - 379 = 46). Como 425 es mayor y es negativo, el resultado es -46."
+        },
+        {
+          "question": "En la operación a - b = c, ¿cómo se llama a 'b'?",
+          "options": ["Minuendo", "Sustraendo", "Diferencia", "Residuo"],
+          "correct": 1,
+          "explanation": "El sustraendo es la cantidad que se resta o 'sustrae' del minuendo."
+        }
+      ]
+    },
+    {
+      "id": "mat-u2-l2",
+      "title": "Signos de Agrupación",
+      "content": "<h3>Eliminación de Paréntesis, Corchetes y Llaves</h3><p>Para resolver operaciones complejas como $2 - (3 - 5)$, debes eliminar los signos de agrupación siguiendo este orden lógico (de adentro hacia afuera) y aplicando estas reglas:</p><ul><li><strong>Signo (+) antes del paréntesis:</strong> Los números de adentro <strong>conservan</strong> su signo. <br><em>Ejemplo:</em> $+(4 - 3) \u2192 +4 - 3$.</li><li><strong>Signo (-) antes del paréntesis:</strong> Los números de adentro <strong>cambian</strong> su signo. <br><em>Ejemplo:</em> $-(4 - 3) \u2192 -4 + 3$.</li></ul><p><strong>Jerarquía de símbolos:</strong> Generalmente se resuelven primero los Paréntesis $( )$, luego Corchetes $[ ]$ y al final Llaves $\\{ \\}$.</p>",
+      "quiz": [
+        {
+          "question": "¿Cuál es el resultado de -(14) - (-10)?",
+          "options": ["-24", "-4", "4", "24"],
+          "correct": 1,
+          "explanation": "El menos cambia el signo del -10 a +10. La operación queda -14 + 10 = -4."
+        },
+        {
+          "question": "Si un paréntesis está precedido por un signo negativo, ¿qué ocurre con los términos de adentro?",
+          "options": ["Se multiplican por cero", "Conservan su signo", "Cambian su signo", "Se vuelven positivos siempre"],
+          "correct": 2,
+          "explanation": "Un signo negativo antes de un signo de agrupación invierte los signos de todos los términos contenidos."
+        },
+        {
+          "question": "Resuelve: 6 - (2 - 1)",
+          "options": ["5", "7", "3", "4"],
+          "correct": 0,
+          "explanation": "Primero resolvemos dentro del paréntesis: (2 - 1) = 1. Luego la resta: 6 - 1 = 5."
+        },
+        {
+          "question": "¿Cuál es el resultado de (-8) + (-3)?",
+          "options": ["-5", "11", "-11", "5"],
+          "correct": 2,
+          "explanation": "Al eliminar paréntesis precedidos por +, los signos se mantienen: -8 - 3 = -11."
+        },
+        {
+          "question": "En la expresión -[ -8 + (4 - 7) ], ¿qué operación se hace primero?",
+          "options": ["-8 + 4", "4 - 7", "Multiplicar por -", "Sumar 8"],
+          "correct": 1,
+          "explanation": "Se comienza por el signo de agrupación más interno, que es el paréntesis (4 - 7)."
+        }
+      ]
+    },
+    {
+      "id": "mat-u2-l3",
+      "title": "Multiplicación y División de Enteros",
+      "content": "<h3>Leyes de los Signos (Multiplicación y División)</h3><p>Aquí es donde sí aplica la regla de 'menos por menos es más'. Estas reglas son exclusivas para multiplicación y división, no las confundas con la suma.</p><ul><li><strong>Signos Iguales:</strong> El resultado es <strong>Positivo</strong> (+).<br>$(+) \u00d7 (+) = +$<br>$(-) \u00d7 (-) = +$</li><li><strong>Signos Diferentes:</strong> El resultado es <strong>Negativo</strong> (-).<br>$(+) \u00d7 (-) = -$<br>$(-) \u00d7 (+) = -$</li></ul><p><strong>División:</strong> Se cumple la fórmula $a = b \\cdot p + r$ (Dividendo = Divisor $\u00d7$ Cociente + Residuo). Si el residuo es 0, la división es exacta.</p>",
+      "quiz": [
+        {
+          "question": "¿Cuál es el resultado de (-3)(-4)(-6)?",
+          "options": ["72", "-72", "13", "-13"],
+          "correct": 1,
+          "explanation": "Primero (-3)(-4) = 12 positivo. Luego (12)(-6) = -72 (más por menos es menos)."
+        },
+        {
+          "question": "En la división, si el residuo es 0, se dice que la división es:",
+          "options": ["Inexacta", "Entera", "Exacta", "Imaginaria"],
+          "correct": 2,
+          "explanation": "Una división es exacta cuando el dividendo es múltiplo del divisor y no sobra nada (residuo 0)."
+        },
+        {
+          "question": "Si multiplicamos dos números con signos diferentes, el resultado será:",
+          "options": ["Positivo", "Negativo", "Cero", "Depende del mayor"],
+          "correct": 1,
+          "explanation": "Según la ley de los signos, (+) por (-) o (-) por (+) siempre resulta en negativo."
+        },
+        {
+          "question": "Calcula: (8)(-5)",
+          "options": ["40", "13", "3", "-40"],
+          "correct": 3,
+          "explanation": "Signos diferentes dan negativo: 8 * 5 = 40, resultado -40."
+        },
+        {
+          "question": "En la expresión a / b, ¿qué condición debe cumplir 'b'?",
+          "options": ["Debe ser mayor que a", "Debe ser par", "Debe ser diferente de cero", "Debe ser negativo"],
+          "correct": 2,
+          "explanation": "La división por cero no está definida en los números reales."
+        }
+      ]
+    }
+  ]

@@ -1,0 +1,113 @@
+[
+    {
+      "id": "mat-u5-l1",
+      "title": "Clasificación y Escritura de Decimales",
+      "content": "<h3>¿Qué es un Número Decimal?</h3><p>Es la expresión lineal de una fracción. Se dividen en:</p><ul><li><strong>Exactos:</strong> Tienen fin (Ej: 0.25).</li><li><strong>Periódicos:</strong> Una parte se repite infinitamente (Ej: 0.333... o 0.3&#773;).</li><li><strong>No Periódicos:</strong> Infinitos sin patrón (Ej: &pi; = 3.14159...).</li></ul><h3>Valor Posicional</h3><p>Del punto a la derecha, los nombres cambian según la posición:</p><ul><li>1&ordf; posición: <strong>Décimos</strong></li><li>2&ordf; posición: <strong>Centésimos</strong></li><li>3&ordf; posición: <strong>Milésimos</strong></li><li>4&ordf; posición: <strong>Diezmilésimos</strong></li></ul><p><em>Ejemplo:</em> 0.005 se lee 'Cinco milésimos'.</p>",
+      "quiz": [
+        {
+          "question": "¿Cómo se clasifica el número 0.3333...?",
+          "options": ["Decimal Exacto", "Decimal Periódico Puro", "Entero", "Irracional"],
+          "correct": 1,
+          "explanation": "Es periódico puro porque la cifra 3 se repite infinitamente inmediatamente después del punto."
+        },
+        {
+          "question": "El número 0.075 se lee como:",
+          "options": ["Setenta y cinco milésimos", "Setenta y cinco centésimos", "Setenta y cinco diezmilésimos", "Siete punto cinco"],
+          "correct": 0,
+          "explanation": "Ocupa tres lugares después del punto (décimos, centésimos, milésimos). Por tanto, son milésimos."
+        },
+        {
+          "question": "¿Qué tipo de decimal es 0.5?",
+          "options": ["Periódico", "Exacto", "Mixto", "Infinito"],
+          "correct": 1,
+          "explanation": "Es exacto porque tiene un número finito de cifras decimales y no tiene residuo."
+        },
+        {
+          "question": "En el número 12.3456, ¿qué cifra ocupa el lugar de los centésimos?",
+          "options": ["3", "4", "5", "6"],
+          "correct": 1,
+          "explanation": "3 son décimos, 4 son centésimos, 5 son milésimos."
+        },
+        {
+          "question": "¿Cuál es la característica de los decimales no periódicos?",
+          "options": ["Tienen fin", "Se repiten patrones", "Son infinitos sin patrón fijo", "Son siempre pares"],
+          "correct": 2,
+          "explanation": "Los no periódicos (como Pi) tienen infinitas cifras decimales que no siguen una secuencia repetitiva."
+        }
+      ]
+    },
+    {
+      "id": "mat-u5-l2",
+      "title": "Operaciones con Punto Decimal",
+      "content": "<h3>Reglas de Oro para el Examen</h3><p><strong>1. Suma y Resta:</strong><br>Lo más importante es <strong>alinear el punto decimal</strong>. Si a un número le faltan decimales, rellena con ceros.<br><em>Ejemplo:</em> 5 + 3.2 &rarr; 5.0 + 3.2 = 8.2</p><p><strong>2. Multiplicación:</strong><br>Multiplica normal como si fueran enteros. Al final, cuenta cuántos decimales hay en total entre los factores y recorre el punto esa misma cantidad de lugares hacia la izquierda en el resultado.</p><p><strong>3. División:</strong><br>Si hay punto afuera (divisor), recórrelo a la derecha hasta que desaparezca. Adentro (dividendo) recorres el punto la misma cantidad de lugares (agregando ceros si hace falta). El punto del dividendo se sube directo al resultado.</p>",
+      "quiz": [
+        {
+          "question": "Al sumar 3.5 + 1.25, el resultado es:",
+          "options": ["4.30", "4.75", "3.75", "5.00"],
+          "correct": 1,
+          "explanation": "Alineamos: 3.50 + 1.25 = 4.75. (Se agregó un cero al 3.5 para igualar cifras)."
+        },
+        {
+          "question": "En la multiplicación 2.5 x 0.4, ¿cuántos lugares decimales tendrá el resultado antes de simplificar?",
+          "options": ["0", "1", "2", "3"],
+          "correct": 2,
+          "explanation": "2.5 tiene 1 decimal, 0.4 tiene 1 decimal. Total: 1+1=2 lugares decimales en el resultado."
+        },
+        {
+          "question": "Para dividir 45 entre 0.5, primero debemos:",
+          "options": ["Dividir directo", "Recorrer el punto del divisor a la derecha", "Agregar ceros al divisor", "Multiplicar por 2"],
+          "correct": 1,
+          "explanation": "No se puede dividir entre decimal. Recorremos el punto en 0.5 (se vuelve 5) y en 45 (se vuelve 450)."
+        },
+        {
+          "question": "Resultado de 0.2 x 0.3:",
+          "options": ["0.6", "0.06", "6.0", "0.006"],
+          "correct": 1,
+          "explanation": "2 x 3 = 6. Hay 2 decimales en total. Recorremos el punto 2 lugares: .06 -> 0.06"
+        },
+        {
+          "question": "Si restamos 10 - 0.5, obtenemos:",
+          "options": ["9.5", "0.5", "10.5", "9.0"],
+          "correct": 0,
+          "explanation": "Alineamos: 10.0 - 0.5. Pedimos prestado y resulta 9.5"
+        }
+      ]
+    },
+    {
+      "id": "mat-u5-l3",
+      "title": "Conversiones: Fracción a Decimal y viceversa",
+      "content": "<h3>De Fracción a Decimal</h3><p>Simplemente realiza la división: el de arriba (numerador) va adentro de la casita, y el de abajo (denominador) va afuera.<br><em>Ejemplo:</em> 1/4 &rarr; 1 &divide; 4 = 0.25</p><h3>De Decimal a Fracción</h3><p>Escribe el número sin punto en el numerador. En el denominador pon un 1 seguido de tantos ceros como cifras decimales tenga.<br><em>Ejemplo:</em> 0.5 &rarr; 5/10. ¡Simplifica siempre! 5/10 = 1/2.</p>",
+      "quiz": [
+        {
+          "question": "Convierte 0.75 a fracción simplificada:",
+          "options": ["75/100", "3/4", "1/4", "7/5"],
+          "correct": 1,
+          "explanation": "0.75 = 75/100. Dividimos entre 25 arriba y abajo: 75/25=3 y 100/25=4. Resultado: 3/4."
+        },
+        {
+          "question": "¿A qué decimal equivale la fracción 1/5?",
+          "options": ["0.5", "0.2", "0.1", "0.25"],
+          "correct": 1,
+          "explanation": "Dividimos 1 entre 5. Como no cabe, ponemos punto y bajamos cero: 10 entre 5 toca a 2. Resultado 0.2"
+        },
+        {
+          "question": "La fracción 3/2 expresada en decimal es:",
+          "options": ["1.5", "0.66", "1.2", "3.2"],
+          "correct": 0,
+          "explanation": "3 entre 2 es 1 y sobra 1. Bajamos cero, 10 entre 2 es 5. Resultado 1.5"
+        },
+        {
+          "question": "Convierte 0.001 a fracción:",
+          "options": ["1/10", "1/100", "1/1000", "1/10000"],
+          "correct": 2,
+          "explanation": "Hay 3 cifras decimales, por lo tanto el denominador lleva 3 ceros: 1/1000."
+        },
+        {
+          "question": "¿Qué fracción representa 0.5?",
+          "options": ["5/100", "1/2", "1/5", "5/1"],
+          "correct": 1,
+          "explanation": "0.5 = 5/10. Simplificando (quinta parte) queda 1/2."
+        }
+      ]
+    }
+  ]

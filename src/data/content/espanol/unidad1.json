@@ -1,0 +1,22 @@
+﻿[
+  {
+    "id": "esp-u1-l1",
+    "title": "Funciones de la Lengua",
+    "content": "<h3>¿Para qué hablamos?</h3><p>Las funciones de la lengua son los distintos objetivos con los que usamos el lenguaje. No es lo mismo querer informar que querer convencer.</p><h4>Las 3 principales para el examen:</h4><ul><li><strong>Referencial:</strong> Transmite información objetiva (Noticias, libros de texto). <br><em>Ejemplo: 'La fórmula del agua es H2O'.</em></li><li><strong>Apelativa:</strong> Busca convencer u ordenar al receptor (Publicidad, discursos políticos). <br><em>Ejemplo: '¡Vota por mí!' o 'Lave bien sus manos'.</em></li><li><strong>Poética:</strong> Busca embellecer el mensaje (Literatura, poemas). <br><em>Ejemplo: 'Tus ojos son como dos luceros'.</em></li></ul>",
+    "quiz": {
+      "question": "Si lees un cartel que dice: '¡Prohibido fumar!', ¿qué función de la lengua predomina?",
+      "options": ["Referencial (Informa)", "Apelativa (Ordena)", "Poética (Embellece)", "Fática (Abre canal)"],
+      "correct": 1
+    }
+  },
+  {
+    "id": "esp-u1-l2",
+    "title": "Formas del Discurso",
+    "content": "<h3>¿Cómo organizamos lo que decimos?</h3><p>Dependiendo de nuestra intención, el discurso toma diferentes formas:</p><ul><li><strong>Narración:</strong> Cuenta hechos o historias en una secuencia de tiempo (Cuentos, noticias, anécdotas). Tiene inicio, nudo y desenlace.</li><li><strong>Descripción:</strong> Explica cómo es algo o alguien (sus características físicas o psicológicas). Pinta con palabras.</li><li><strong>Argumentación:</strong> Intenta convencer con razones y opiniones (Ensayos, debates).</li></ul>",
+    "quiz": {
+      "question": "¿Qué forma del discurso predomina en una novela de aventuras?",
+      "options": ["Descripción", "Argumentación", "Narración", "Exposición"],
+      "correct": 2
+    }
+  }
+]

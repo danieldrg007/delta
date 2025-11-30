@@ -1,0 +1,97 @@
+{
+  "units": [
+    {
+      "id": "esp",
+      "title": "Español",
+      "description": "Funciones de la lengua, comprensión lectora, gramática y ortografía.",
+      "lessons": [
+        { "id": "esp-1", "title": "Funciones de la lengua", "contentPath": "/content/esp/1.md" },
+        { "id": "esp-2", "title": "Formas del discurso", "contentPath": "/content/esp/2.md" },
+        { "id": "esp-3", "title": "Comprensión de lectura", "contentPath": "/content/esp/3.md" },
+        { "id": "esp-4", "title": "Gramática y redacción", "contentPath": "/content/esp/4.md" }
+      ]
+    },
+    {
+      "id": "mat",
+      "title": "Matemáticas",
+      "description": "Aritmética, álgebra, geometría, y manejo de datos.",
+      "lessons": [
+        { "id": "mat-1", "title": "Significado y uso de los números", "contentPath": "/content/mat/1.md" },
+        { "id": "mat-2", "title": "Álgebra básica", "contentPath": "/content/mat/2.md" },
+        { "id": "mat-3", "title": "Ecuaciones de primer grado", "contentPath": "/content/mat/3.md" },
+        { "id": "mat-4", "title": "Geometría euclidiana", "contentPath": "/content/mat/4.md" }
+      ]
+    },
+    {
+      "id": "fis",
+      "title": "Física",
+      "description": "Cinemática, fuerzas, energía, calor y electromagnetismo.",
+      "lessons": [
+        { "id": "fis-1", "title": "El movimiento y la fuerza", "contentPath": "/content/fis/1.md" },
+        { "id": "fis-2", "title": "Leyes de Newton", "contentPath": "/content/fis/2.md" },
+        { "id": "fis-3", "title": "Energía y sus transformaciones", "contentPath": "/content/fis/3.md" }
+      ]
+    },
+    {
+      "id": "quim",
+      "title": "Química",
+      "description": "Propiedades de la materia, estructura atómica y reacciones.",
+      "lessons": [
+        { "id": "quim-1", "title": "Características de los materiales", "contentPath": "/content/quim/1.md" },
+        { "id": "quim-2", "title": "Estructura y periodicidad", "contentPath": "/content/quim/2.md" },
+        { "id": "quim-3", "title": "La reacción química", "contentPath": "/content/quim/3.md" }
+      ]
+    },
+    {
+      "id": "bio",
+      "title": "Biología",
+      "description": "Célula, biodiversidad, reproducción y evolución.",
+      "lessons": [
+        { "id": "bio-1", "title": "El valor de la biodiversidad", "contentPath": "/content/bio/1.md" },
+        { "id": "bio-2", "title": "Tecnología y sociedad", "contentPath": "/content/bio/2.md" },
+        { "id": "bio-3", "title": "Transformación de materia y energía", "contentPath": "/content/bio/3.md" }
+      ]
+    },
+    {
+      "id": "geo",
+      "title": "Geografía",
+      "description": "Espacio geográfico, recursos naturales y población mundial.",
+      "lessons": [
+        { "id": "geo-1", "title": "El espacio geográfico", "contentPath": "/content/geo/1.md" },
+        { "id": "geo-2", "title": "Recursos naturales y ambiente", "contentPath": "/content/geo/2.md" },
+        { "id": "geo-3", "title": "Dinámica de la población", "contentPath": "/content/geo/3.md" }
+      ]
+    },
+    {
+      "id": "hist-univ",
+      "title": "Historia Universal",
+      "description": "De principios del siglo XVI a la época contemporánea.",
+      "lessons": [
+        { "id": "hu-1", "title": "La historia como ciencia", "contentPath": "/content/hu/1.md" },
+        { "id": "hu-2", "title": "Revoluciones burguesas", "contentPath": "/content/hu/2.md" },
+        { "id": "hu-3", "title": "Guerras mundiales", "contentPath": "/content/hu/3.md" }
+      ]
+    },
+    {
+      "id": "hist-mx",
+      "title": "Historia de México",
+      "description": "Culturas prehispánicas, virreinato, independencia y México moderno.",
+      "lessons": [
+        { "id": "hm-1", "title": "Las culturas prehispánicas", "contentPath": "/content/hm/1.md" },
+        { "id": "hm-2", "title": "La Nueva España", "contentPath": "/content/hm/2.md" },
+        { "id": "hm-3", "title": "Independencia de México", "contentPath": "/content/hm/3.md" },
+        { "id": "hm-4", "title": "La Revolución Mexicana", "contentPath": "/content/hm/4.md" }
+      ]
+    },
+    {
+      "id": "fce",
+      "title": "Formación Cívica y Ética",
+      "description": "Valores, derechos humanos, democracia y participación ciudadana.",
+      "lessons": [
+        { "id": "fce-1", "title": "La formación cívica y ética", "contentPath": "/content/fce/1.md" },
+        { "id": "fce-2", "title": "Identidad e interculturalidad", "contentPath": "/content/fce/2.md" },
+        { "id": "fce-3", "title": "Democracia y participación", "contentPath": "/content/fce/3.md" }
+      ]
+    }
+  ]
+}
